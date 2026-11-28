@@ -637,3 +637,4 @@
 2026-11-27 · ERVWYHEPWHSVPCPQ · cosmetic_antiaging_neuromodulator · rank 83 · drp-427443-01
 2026-11-27 · GNHQEAQLR · cosmetic_antiaging_neuromodulator · rank 87 · drp-122620-04
 2026-11-28 · ADIKNDKWHSDPLY · cosmetic_antiwrinkle_lifting · rank 83 · drp-970483-00
+2026-11-28 · ERDK · cosmetic_antiwrinkle_lifting · rank 82 · drp-668546-02
