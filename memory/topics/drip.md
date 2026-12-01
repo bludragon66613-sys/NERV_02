@@ -642,3 +642,4 @@
 2026-11-29 · EIFMQWFRCTWLWA · cosmetic_wound_healing · rank 84 · drp-117919-01
 2026-11-30 · FSILF · cosmetic_brightening_depigmentation · rank 81 · drp-583193-00
 2026-11-30 · WDLFL · cosmetic_brightening_depigmentation · rank 80 · drp-022451-02
+2026-12-01 · IVLDVYRHTYCRHEHYKHEV · cosmetic_antimicrobial_skin · rank 88 · drp-102262-04
