@@ -643,3 +643,4 @@
 2026-11-30 · FSILF · cosmetic_brightening_depigmentation · rank 81 · drp-583193-00
 2026-11-30 · WDLFL · cosmetic_brightening_depigmentation · rank 80 · drp-022451-02
 2026-12-01 · IVLDVYRHTYCRHEHYKHEV · cosmetic_antimicrobial_skin · rank 88 · drp-102262-04
+2026-12-02 · CQGSDQKSSLAAAAY · cosmetic_antiinflammatory_skin · rank 81 · drp-859533-02
