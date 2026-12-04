@@ -646,3 +646,4 @@
 2026-12-02 · CQGSDQKSSLAAAAY · cosmetic_antiinflammatory_skin · rank 81 · drp-859533-02
 2026-12-03 · NKIDSTMRSE · cosmetic_barrier_moisturizing · rank 81 · drp-033455-01
 2026-12-04 · DWQSSLAHI · cosmetic_hair_growth · rank 85 · drp-438203-03
+2026-12-04 · TSFVFRHKWCEVSHYM · cosmetic_hair_growth · rank 88 · drp-570898-01
