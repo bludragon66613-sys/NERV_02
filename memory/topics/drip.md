@@ -647,3 +647,4 @@
 2026-12-03 · NKIDSTMRSE · cosmetic_barrier_moisturizing · rank 81 · drp-033455-01
 2026-12-04 · DWQSSLAHI · cosmetic_hair_growth · rank 85 · drp-438203-03
 2026-12-04 · TSFVFRHKWCEVSHYM · cosmetic_hair_growth · rank 88 · drp-570898-01
+2026-12-05 · EITCDSYPKFTN · cosmetic_eye_area · rank 81 · drp-235469-01
