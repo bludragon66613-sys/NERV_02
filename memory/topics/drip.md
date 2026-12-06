@@ -650,3 +650,4 @@
 2026-12-05 · EITCDSYPKFTN · cosmetic_eye_area · rank 81 · drp-235469-01
 2026-12-05 · AWIE · cosmetic_eye_area · rank 90 · drp-036170-01
 2026-12-06 · LCGWE · cosmetic_lip · rank 85 · drp-397202-01
+2026-12-06 · KPYKAYGGEN · cosmetic_lip · rank 84 · drp-380181-00
