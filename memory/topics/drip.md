@@ -653,3 +653,4 @@
 2026-12-06 · KPYKAYGGEN · cosmetic_lip · rank 84 · drp-380181-00
 2026-12-07 · RWWDHDGQYHR · cosmetic_postprocedure · rank 84 · drp-118545-00
 2026-12-07 · HDK · cosmetic_postprocedure · rank 87 · drp-274937-01
+2026-12-08 · AQV · cosmetic_cell_penetrating · rank 90 · drp-347259-02
