@@ -654,3 +654,4 @@
 2026-12-07 · RWWDHDGQYHR · cosmetic_postprocedure · rank 84 · drp-118545-00
 2026-12-07 · HDK · cosmetic_postprocedure · rank 87 · drp-274937-01
 2026-12-08 · AQV · cosmetic_cell_penetrating · rank 90 · drp-347259-02
+2026-12-09 · CGH · cosmetic_sensory · rank 88 · drp-835425-01
