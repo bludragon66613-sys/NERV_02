@@ -657,3 +657,4 @@
 2026-12-09 · CGH · cosmetic_sensory · rank 88 · drp-835425-01
 2026-12-09 · CRTHKLWIQVEMIMYC · cosmetic_sensory · rank 85 · drp-659035-02
 2026-12-10 · SHMHPQTV · cosmetic_longevity_adjacent · rank 82 · drp-882998-02
+2026-12-11 · PWFEY · cosmetic_collagen_stimulating · rank 81 · drp-818333-02
