@@ -660,3 +660,4 @@
 2026-12-11 · PWFEY · cosmetic_collagen_stimulating · rank 81 · drp-818333-02
 2026-12-12 · KERHRAGITSPIVFRE · cosmetic_antiaging_neuromodulator · rank 85 · drp-121471-03
 2026-12-13 · AIKYIDHPEQYWFDMEFYW · cosmetic_antiwrinkle_lifting · rank 84 · drp-467756-01
+2026-12-13 · TPMTNFSPDGQ · cosmetic_antiwrinkle_lifting · rank 88 · drp-721616-01
