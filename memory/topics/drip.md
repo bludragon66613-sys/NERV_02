@@ -661,3 +661,4 @@
 2026-12-12 · KERHRAGITSPIVFRE · cosmetic_antiaging_neuromodulator · rank 85 · drp-121471-03
 2026-12-13 · AIKYIDHPEQYWFDMEFYW · cosmetic_antiwrinkle_lifting · rank 84 · drp-467756-01
 2026-12-13 · TPMTNFSPDGQ · cosmetic_antiwrinkle_lifting · rank 88 · drp-721616-01
+2026-12-14 · YRLEYY · cosmetic_wound_healing · rank 82 · drp-420402-02
