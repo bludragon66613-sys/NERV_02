@@ -667,3 +667,4 @@
 2026-12-16 · DVICWKHYERHAMGVTDLA · cosmetic_antimicrobial_skin · rank 81 · drp-248416-02
 2026-12-17 · RSTIRYDWSKMCYMN · cosmetic_antiinflammatory_skin · rank 87 · drp-784183-01
 2026-12-17 · CCNTRSCTILVPKQVRHT · cosmetic_antiinflammatory_skin · rank 81 · drp-738986-02
+2026-12-17 · MEALGHMRGNYWFHGTPVD · cosmetic_antiinflammatory_skin · rank 88 · drp-000201-02
