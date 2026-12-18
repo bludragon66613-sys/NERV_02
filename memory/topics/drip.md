@@ -668,3 +668,4 @@
 2026-12-17 · RSTIRYDWSKMCYMN · cosmetic_antiinflammatory_skin · rank 87 · drp-784183-01
 2026-12-17 · CCNTRSCTILVPKQVRHT · cosmetic_antiinflammatory_skin · rank 81 · drp-738986-02
 2026-12-17 · MEALGHMRGNYWFHGTPVD · cosmetic_antiinflammatory_skin · rank 88 · drp-000201-02
+2026-12-18 · YFW · cosmetic_barrier_moisturizing · rank 87 · drp-771596-02
