@@ -672,3 +672,4 @@
 2026-12-18 · WMFCNKSAETRYWVT · cosmetic_barrier_moisturizing · rank 86 · drp-062531-04
 2026-12-18 · KKLRTFGPGVQR · cosmetic_barrier_moisturizing · rank 82 · drp-515810-00
 2026-12-19 · LNSQFQEWHSPIFFA · cosmetic_hair_growth · rank 80 · drp-769944-04
+2026-12-19 · HDF · cosmetic_hair_growth · rank 87 · drp-456595-02
