@@ -676,3 +676,4 @@
 2026-12-19 · IDRTDTDPTQCMNCSCLK · cosmetic_hair_growth · rank 83 · drp-032014-00
 2026-12-20 · IMFWILGPDAESYM · cosmetic_eye_area · rank 84 · drp-545497-00
 2026-12-20 · KSMIHYTWQEISIKFEAM · cosmetic_eye_area · rank 81 · drp-403739-01
+2026-12-20 · PWRDKIQQNIKCMIKC · cosmetic_eye_area · rank 84 · drp-598544-01
