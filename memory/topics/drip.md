@@ -674,3 +674,4 @@
 2026-12-19 · LNSQFQEWHSPIFFA · cosmetic_hair_growth · rank 80 · drp-769944-04
 2026-12-19 · HDF · cosmetic_hair_growth · rank 87 · drp-456595-02
 2026-12-19 · IDRTDTDPTQCMNCSCLK · cosmetic_hair_growth · rank 83 · drp-032014-00
+2026-12-20 · IMFWILGPDAESYM · cosmetic_eye_area · rank 84 · drp-545497-00
