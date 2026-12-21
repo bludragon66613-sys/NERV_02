@@ -679,3 +679,4 @@
 2026-12-20 · PWRDKIQQNIKCMIKC · cosmetic_eye_area · rank 84 · drp-598544-01
 2026-12-21 · EWCDTNTMIECHGQWDP · cosmetic_lip · rank 82 · drp-101247-01
 2026-12-21 · DQYEVGQYNQHC · cosmetic_lip · rank 88 · drp-375631-03
+2026-12-21 · CYLCVDFM · cosmetic_lip · rank 86 · drp-947945-00
