@@ -686,3 +686,4 @@
 2026-12-23 · ESLIALPSTNR · cosmetic_cell_penetrating · rank 85 · drp-609091-01
 2026-12-23 · KHFIETQRERVEC · cosmetic_cell_penetrating · rank 81 · drp-993107-02
 2026-12-23 · QGVRFSESCAFCQAVQT · cosmetic_cell_penetrating · rank 79 · drp-029065-01
+2026-12-24 · QYNEGCRPLGKFSVI · cosmetic_sensory · rank 83 · drp-608911-02
