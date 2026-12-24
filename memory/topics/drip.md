@@ -688,3 +688,4 @@
 2026-12-23 · QGVRFSESCAFCQAVQT · cosmetic_cell_penetrating · rank 79 · drp-029065-01
 2026-12-24 · QYNEGCRPLGKFSVI · cosmetic_sensory · rank 83 · drp-608911-02
 2026-12-24 · SFVINKYPNCSWAVILF · cosmetic_sensory · rank 85 · drp-745286-00
+2026-12-24 · KWFNKAQMF · cosmetic_sensory · rank 83 · drp-328670-01
