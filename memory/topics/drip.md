@@ -689,3 +689,4 @@
 2026-12-24 · QYNEGCRPLGKFSVI · cosmetic_sensory · rank 83 · drp-608911-02
 2026-12-24 · SFVINKYPNCSWAVILF · cosmetic_sensory · rank 85 · drp-745286-00
 2026-12-24 · KWFNKAQMF · cosmetic_sensory · rank 83 · drp-328670-01
+2026-12-25 · PQANSR · cosmetic_longevity_adjacent · rank 85 · drp-820738-02
