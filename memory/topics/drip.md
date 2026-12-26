@@ -693,3 +693,4 @@
 2026-12-25 · WGLSKRTMTRPYLNHHA · cosmetic_longevity_adjacent · rank 86 · drp-629612-00
 2026-12-25 · NDHYE · cosmetic_longevity_adjacent · rank 82 · drp-938608-01
 2026-12-26 · EFFGMMGAG · cosmetic_collagen_stimulating · rank 86 · drp-976503-03
+2026-12-26 · MIPNTNFYCIQCTYT · cosmetic_collagen_stimulating · rank 87 · drp-400204-04
