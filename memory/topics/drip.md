@@ -697,3 +697,4 @@
 2026-12-26 · ILCWPENEPKDQECGYERG · cosmetic_collagen_stimulating · rank 82 · drp-797740-03
 2026-12-27 · QDEPYQREEMNMAQQKGWM · cosmetic_antiaging_neuromodulator · rank 88 · drp-441592-00
 2026-12-27 · RLACDCTKLSHGEIQSSGQ · cosmetic_antiaging_neuromodulator · rank 86 · drp-592448-04
+2026-12-27 · CSSCY · cosmetic_antiaging_neuromodulator · rank 84 · drp-642105-02
