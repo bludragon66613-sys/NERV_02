@@ -1,0 +1,5572 @@
+{
+  "generated_at": "2026-12-27 12:47 UTC",
+  "elapsed_sec": 3.1,
+  "market_scan": {
+    "timestamp": 1798375648,
+    "total_markets": 235,
+    "top_opportunities": [
+      {
+        "coin": "BIGTIME",
+        "score": 92.1,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -379.8% (shorts squeezed)",
+        "mark_px": 0.005187,
+        "change_24h_pct": 29.09,
+        "funding_apr_pct": -379.78,
+        "funding_8h_pct": -0.3468,
+        "oi_usd_m": 1.2,
+        "volume_24h_m": 3.38,
+        "vol_oi_ratio": 2.82,
+        "premium_pct": 3.2096,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "DYM",
+        "score": 88.2,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -111.3% (shorts squeezed)",
+        "mark_px": 0.00923,
+        "change_24h_pct": 16.69,
+        "funding_apr_pct": -111.26,
+        "funding_8h_pct": -0.1016,
+        "oi_usd_m": 0.36,
+        "volume_24h_m": 1.18,
+        "vol_oi_ratio": 3.29,
+        "premium_pct": 1.8085,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "MOVE",
+        "score": 73.7,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -59.4% (shorts squeezed)",
+        "mark_px": 0.004236,
+        "change_24h_pct": -12.52,
+        "funding_apr_pct": -59.38,
+        "funding_8h_pct": -0.0542,
+        "oi_usd_m": 0.8,
+        "volume_24h_m": 1.57,
+        "vol_oi_ratio": 1.96,
+        "premium_pct": 0.6567,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "INIT",
+        "score": 72.4,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -547.5% (shorts squeezed)",
+        "mark_px": 0.2402,
+        "change_24h_pct": -0.2,
+        "funding_apr_pct": -547.5,
+        "funding_8h_pct": -0.5,
+        "oi_usd_m": 1.42,
+        "volume_24h_m": 5.8,
+        "vol_oi_ratio": 4.08,
+        "premium_pct": 7.5521,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "ME",
+        "score": 39.4,
+        "signal": "VOLUME_SPIKE",
+        "reason": "Volume = 2.1x OI (unusual activity)",
+        "mark_px": 0.02962,
+        "change_24h_pct": -6.91,
+        "funding_apr_pct": -11.3,
+        "funding_8h_pct": -0.0103,
+        "oi_usd_m": 0.27,
+        "volume_24h_m": 0.56,
+        "vol_oi_ratio": 2.05,
+        "premium_pct": 0.2694,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "RUNE",
+        "score": 38.4,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.49422,
+        "change_24h_pct": 2.02,
+        "funding_apr_pct": -43.23,
+        "funding_8h_pct": -0.0395,
+        "oi_usd_m": 2.54,
+        "volume_24h_m": 0.6,
+        "vol_oi_ratio": 0.24,
+        "premium_pct": 0.7291,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "FOGO",
+        "score": 29.6,
+        "signal": "VOLUME_SPIKE",
+        "reason": "Volume = 2.9x OI (unusual activity)",
+        "mark_px": 0.001265,
+        "change_24h_pct": -4.67,
+        "funding_apr_pct": 0.95,
+        "funding_8h_pct": 0.0009,
+        "oi_usd_m": 0.2,
+        "volume_24h_m": 0.59,
+        "vol_oi_ratio": 2.92,
+        "premium_pct": 0.1579,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "NOT",
+        "score": 27.0,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.000291,
+        "change_24h_pct": -1.02,
+        "funding_apr_pct": -25.69,
+        "funding_8h_pct": -0.0235,
+        "oi_usd_m": 0.45,
+        "volume_24h_m": 0.06,
+        "vol_oi_ratio": 0.14,
+        "premium_pct": 0.6826,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "HYPER",
+        "score": 26.1,
+        "signal": "VOLUME_SPIKE",
+        "reason": "Volume = 2.1x OI (unusual activity)",
+        "mark_px": 0.0323,
+        "change_24h_pct": -1.35,
+        "funding_apr_pct": 1.37,
+        "funding_8h_pct": 0.0013,
+        "oi_usd_m": 0.04,
+        "volume_24h_m": 0.09,
+        "vol_oi_ratio": 2.08,
+        "premium_pct": 0.17,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "2Z",
+        "score": 24.9,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.012929,
+        "change_24h_pct": -5.8,
+        "funding_apr_pct": 1.37,
+        "funding_8h_pct": 0.0013,
+        "oi_usd_m": 0.19,
+        "volume_24h_m": 0.22,
+        "vol_oi_ratio": 1.11,
+        "premium_pct": 0.3007,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "XAI",
+        "score": 21.0,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.00449,
+        "change_24h_pct": 2.51,
+        "funding_apr_pct": 1.37,
+        "funding_8h_pct": 0.0013,
+        "oi_usd_m": 0.14,
+        "volume_24h_m": 0.17,
+        "vol_oi_ratio": 1.22,
+        "premium_pct": 0.2222,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "SKR",
+        "score": 20.1,
+        "signal": "VOLUME_SPIKE",
+        "reason": "Volume = 1.6x OI (unusual activity)",
+        "mark_px": 0.008982,
+        "change_24h_pct": 0.8,
+        "funding_apr_pct": 1.37,
+        "funding_8h_pct": 0.0013,
+        "oi_usd_m": 0.12,
+        "volume_24h_m": 0.18,
+        "vol_oi_ratio": 1.57,
+        "premium_pct": 0.0891,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "PURR",
+        "score": 19.1,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.07562,
+        "change_24h_pct": 0.14,
+        "funding_apr_pct": 11.91,
+        "funding_8h_pct": 0.0109,
+        "oi_usd_m": 9.94,
+        "volume_24h_m": 0.23,
+        "vol_oi_ratio": 0.02,
+        "premium_pct": 0.489,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "ANIME",
+        "score": 18.6,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.002044,
+        "change_24h_pct": 0.2,
+        "funding_apr_pct": -5.99,
+        "funding_8h_pct": -0.0055,
+        "oi_usd_m": 0.18,
+        "volume_24h_m": 0.13,
+        "vol_oi_ratio": 0.73,
+        "premium_pct": 0.3413,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "BABY",
+        "score": 17.0,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.004913,
+        "change_24h_pct": -2.07,
+        "funding_apr_pct": -11.69,
+        "funding_8h_pct": -0.0107,
+        "oi_usd_m": 0.39,
+        "volume_24h_m": 0.12,
+        "vol_oi_ratio": 0.31,
+        "premium_pct": 0.2234,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "MEME",
+        "score": 16.7,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.000371,
+        "change_24h_pct": 1.64,
+        "funding_apr_pct": -9.93,
+        "funding_8h_pct": -0.0091,
+        "oi_usd_m": 0.98,
+        "volume_24h_m": 0.27,
+        "vol_oi_ratio": 0.27,
+        "premium_pct": 0.2688,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "TNSR",
+        "score": 15.4,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.01295,
+        "change_24h_pct": 3.19,
+        "funding_apr_pct": 1.37,
+        "funding_8h_pct": 0.0013,
+        "oi_usd_m": 0.03,
+        "volume_24h_m": 0.03,
+        "vol_oi_ratio": 0.95,
+        "premium_pct": 0.0772,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "STRK",
+        "score": 15.1,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.06254,
+        "change_24h_pct": 4.09,
+        "funding_apr_pct": 1.37,
+        "funding_8h_pct": 0.0013,
+        "oi_usd_m": 18.1,
+        "volume_24h_m": 11.58,
+        "vol_oi_ratio": 0.64,
+        "premium_pct": 0.032,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "kPEPE",
+        "score": 14.9,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.0038,
+        "change_24h_pct": -1.86,
+        "funding_apr_pct": -6.9,
+        "funding_8h_pct": -0.0063,
+        "oi_usd_m": 14.92,
+        "volume_24h_m": 5.68,
+        "vol_oi_ratio": 0.38,
+        "premium_pct": 0.1314,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "TAO",
+        "score": 14.8,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 186.45,
+        "change_24h_pct": 5.94,
+        "funding_apr_pct": 1.37,
+        "funding_8h_pct": 0.0013,
+        "oi_usd_m": 23.76,
+        "volume_24h_m": 11.2,
+        "vol_oi_ratio": 0.47,
+        "premium_pct": 0.0054,
+        "predicted_funding_8h_pct": null
+      }
+    ],
+    "extreme_funding": [
+      {
+        "coin": "BIGTIME",
+        "score": 92.1,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -379.8% (shorts squeezed)",
+        "mark_px": 0.005187,
+        "change_24h_pct": 29.09,
+        "funding_apr_pct": -379.78,
+        "funding_8h_pct": -0.3468,
+        "oi_usd_m": 1.2,
+        "volume_24h_m": 3.38,
+        "vol_oi_ratio": 2.82,
+        "premium_pct": 3.2096,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "DYM",
+        "score": 88.2,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -111.3% (shorts squeezed)",
+        "mark_px": 0.00923,
+        "change_24h_pct": 16.69,
+        "funding_apr_pct": -111.26,
+        "funding_8h_pct": -0.1016,
+        "oi_usd_m": 0.36,
+        "volume_24h_m": 1.18,
+        "vol_oi_ratio": 3.29,
+        "premium_pct": 1.8085,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "MOVE",
+        "score": 73.7,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -59.4% (shorts squeezed)",
+        "mark_px": 0.004236,
+        "change_24h_pct": -12.52,
+        "funding_apr_pct": -59.38,
+        "funding_8h_pct": -0.0542,
+        "oi_usd_m": 0.8,
+        "volume_24h_m": 1.57,
+        "vol_oi_ratio": 1.96,
+        "premium_pct": 0.6567,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "INIT",
+        "score": 72.4,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -547.5% (shorts squeezed)",
+        "mark_px": 0.2402,
+        "change_24h_pct": -0.2,
+        "funding_apr_pct": -547.5,
+        "funding_8h_pct": -0.5,
+        "oi_usd_m": 1.42,
+        "volume_24h_m": 5.8,
+        "vol_oi_ratio": 4.08,
+        "premium_pct": 7.5521,
+        "predicted_funding_8h_pct": null
+      }
+    ],
+    "volume_spikes": [
+      {
+        "coin": "BIGTIME",
+        "score": 92.1,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -379.8% (shorts squeezed)",
+        "mark_px": 0.005187,
+        "change_24h_pct": 29.09,
+        "funding_apr_pct": -379.78,
+        "funding_8h_pct": -0.3468,
+        "oi_usd_m": 1.2,
+        "volume_24h_m": 3.38,
+        "vol_oi_ratio": 2.82,
+        "premium_pct": 3.2096,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "DYM",
+        "score": 88.2,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -111.3% (shorts squeezed)",
+        "mark_px": 0.00923,
+        "change_24h_pct": 16.69,
+        "funding_apr_pct": -111.26,
+        "funding_8h_pct": -0.1016,
+        "oi_usd_m": 0.36,
+        "volume_24h_m": 1.18,
+        "vol_oi_ratio": 3.29,
+        "premium_pct": 1.8085,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "MOVE",
+        "score": 73.7,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -59.4% (shorts squeezed)",
+        "mark_px": 0.004236,
+        "change_24h_pct": -12.52,
+        "funding_apr_pct": -59.38,
+        "funding_8h_pct": -0.0542,
+        "oi_usd_m": 0.8,
+        "volume_24h_m": 1.57,
+        "vol_oi_ratio": 1.96,
+        "premium_pct": 0.6567,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "INIT",
+        "score": 72.4,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -547.5% (shorts squeezed)",
+        "mark_px": 0.2402,
+        "change_24h_pct": -0.2,
+        "funding_apr_pct": -547.5,
+        "funding_8h_pct": -0.5,
+        "oi_usd_m": 1.42,
+        "volume_24h_m": 5.8,
+        "vol_oi_ratio": 4.08,
+        "premium_pct": 7.5521,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "ME",
+        "score": 39.4,
+        "signal": "VOLUME_SPIKE",
+        "reason": "Volume = 2.1x OI (unusual activity)",
+        "mark_px": 0.02962,
+        "change_24h_pct": -6.91,
+        "funding_apr_pct": -11.3,
+        "funding_8h_pct": -0.0103,
+        "oi_usd_m": 0.27,
+        "volume_24h_m": 0.56,
+        "vol_oi_ratio": 2.05,
+        "premium_pct": 0.2694,
+        "predicted_funding_8h_pct": null
+      }
+    ],
+    "top_movers_24h": [
+      {
+        "coin": "BIGTIME",
+        "score": 92.1,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -379.8% (shorts squeezed)",
+        "mark_px": 0.005187,
+        "change_24h_pct": 29.09,
+        "funding_apr_pct": -379.78,
+        "funding_8h_pct": -0.3468,
+        "oi_usd_m": 1.2,
+        "volume_24h_m": 3.38,
+        "vol_oi_ratio": 2.82,
+        "premium_pct": 3.2096,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "DYM",
+        "score": 88.2,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -111.3% (shorts squeezed)",
+        "mark_px": 0.00923,
+        "change_24h_pct": 16.69,
+        "funding_apr_pct": -111.26,
+        "funding_8h_pct": -0.1016,
+        "oi_usd_m": 0.36,
+        "volume_24h_m": 1.18,
+        "vol_oi_ratio": 3.29,
+        "premium_pct": 1.8085,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "MOVE",
+        "score": 73.7,
+        "signal": "LONG_BIAS",
+        "reason": "Funding APR -59.4% (shorts squeezed)",
+        "mark_px": 0.004236,
+        "change_24h_pct": -12.52,
+        "funding_apr_pct": -59.38,
+        "funding_8h_pct": -0.0542,
+        "oi_usd_m": 0.8,
+        "volume_24h_m": 1.57,
+        "vol_oi_ratio": 1.96,
+        "premium_pct": 0.6567,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "CASHCAT",
+        "score": 14.3,
+        "signal": "NEUTRAL",
+        "reason": "No strong signal",
+        "mark_px": 0.051494,
+        "change_24h_pct": 8.72,
+        "funding_apr_pct": 1.37,
+        "funding_8h_pct": 0.0013,
+        "oi_usd_m": 7.75,
+        "volume_24h_m": 1.02,
+        "vol_oi_ratio": 0.13,
+        "premium_pct": 0.0369,
+        "predicted_funding_8h_pct": null
+      },
+      {
+        "coin": "ME",
+        "score": 39.4,
+        "signal": "VOLUME_SPIKE",
+        "reason": "Volume = 2.1x OI (unusual activity)",
+        "mark_px": 0.02962,
+        "change_24h_pct": -6.91,
+        "funding_apr_pct": -11.3,
+        "funding_8h_pct": -0.0103,
+        "oi_usd_m": 0.27,
+        "volume_24h_m": 0.56,
+        "vol_oi_ratio": 2.05,
+        "premium_pct": 0.2694,
+        "predicted_funding_8h_pct": null
+      }
+    ]
+  },
+  "macro": {
+    "timestamp": 1798375649,
+    "global": {
+      "total_market_cap_usd": 1804381905986.3042,
+      "total_volume_24h_usd": 30174617038.59182,
+      "btc_dominance_pct": 55.44,
+      "eth_dominance_pct": 10.79,
+      "market_cap_change_24h": -2.1,
+      "active_coins": 20530
+    },
+    "fear_greed": {
+      "value": 16,
+      "classification": "Extreme Fear",
+      "signal": "EXTREME_FEAR \u2192 contrarian LONG setup",
+      "yesterday": 15,
+      "last_week": 15,
+      "trend": "RISING"
+    },
+    "btc_metrics": {
+      "btc_price": 49791,
+      "eth_price": 1592.26,
+      "sol_price": 60.41,
+      "eth_btc_ratio": 0.03198,
+      "btc_24h_pct": 1.14,
+      "btc_7d_pct": 7.9,
+      "btc_30d_pct": -18.8,
+      "eth_30d_pct": -7.55,
+      "sol_30d_pct": -17.41,
+      "market_regime": "MILD_DOWNTREND",
+      "alt_season": false,
+      "btc_vol_24h": 13089670392,
+      "btc_mcap": 1002018501013
+    },
+    "trending": [
+      {
+        "name": "Le Chonk",
+        "symbol": "CHONK",
+        "rank": 790,
+        "score": 0
+      },
+      {
+        "name": "Official Trump",
+        "symbol": "TRUMP",
+        "rank": 122,
+        "score": 1
+      },
+      {
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "rank": 1,
+        "score": 2
+      },
+      {
+        "name": "TAU FA",
+        "symbol": "TAUFA",
+        "rank": 565,
+        "score": 3
+      },
+      {
+        "name": "Magma Finance",
+        "symbol": "MAGMA",
+        "rank": 267,
+        "score": 4
+      },
+      {
+        "name": "Solana",
+        "symbol": "SOL",
+        "rank": 7,
+        "score": 5
+      },
+      {
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "rank": 2,
+        "score": 6
+      }
+    ],
+    "movers": {
+      "top_gainers": [
+        {
+          "symbol": "PIEVERSE",
+          "change_24h": 9.94,
+          "price": 4.57
+        },
+        {
+          "symbol": "UNI",
+          "change_24h": 6.57,
+          "price": 4.69
+        },
+        {
+          "symbol": "TAO",
+          "change_24h": 5.99,
+          "price": 186.51
+        },
+        {
+          "symbol": "NIGHT",
+          "change_24h": 4.33,
+          "price": 0.03886772
+        },
+        {
+          "symbol": "NEXO",
+          "change_24h": 4.3,
+          "price": 0.536144
+        }
+      ],
+      "top_losers": [
+        {
+          "symbol": "BTW",
+          "change_24h": -17.39,
+          "price": 0.700877
+        },
+        {
+          "symbol": "PEARL",
+          "change_24h": -3.95,
+          "price": 1.41
+        },
+        {
+          "symbol": "BDX",
+          "change_24h": -3.57,
+          "price": 0.066807
+        },
+        {
+          "symbol": "XMR",
+          "change_24h": -2.55,
+          "price": 389.54
+        },
+        {
+          "symbol": "M",
+          "change_24h": -2.4,
+          "price": 0.486163
+        }
+      ]
+    },
+    "derived": {
+      "overall_bias": "NEUTRAL",
+      "bias_score": -0.5,
+      "bias_note": "Mixed macro signals \u2014 wait for clarity",
+      "dom_signal": "TRANSITION \u2014 watch BTC.D direction for rotation signal",
+      "alt_season": false
+    }
+  },
+  "leaderboard": {
+    "timestamp": 1798375651,
+    "total_traders_db": 48881,
+    "top_traders": [
+      {
+        "address": "0x5b5d51203a0f9079f8aeb098a6523a13f298c060",
+        "display": "0x5b5d51203a",
+        "account_usd": 5178.039866,
+        "all_time": {
+          "pnl": 311249799.17,
+          "roi": 0.9626141598,
+          "vlm": 6649205898.56
+        },
+        "month": {
+          "pnl": 1.536032,
+          "roi": 0.0002967315
+        },
+        "week": {
+          "pnl": 1.030971,
+          "roi": 0.0001991441
+        },
+        "day": {
+          "pnl": 0.189971,
+          "roi": 3.66892e-05
+        },
+        "positions": [],
+        "trade_stats": {
+          "win_rate": 96.4,
+          "trades": 1453,
+          "wins": 1401,
+          "losses": 52,
+          "avg_win_usd": 229.43,
+          "avg_loss_usd": -100.54,
+          "ev_per_trade": 217.62,
+          "total_pnl_fills": 316207.13,
+          "best_coins": [
+            {
+              "coin": "XMR",
+              "total_pnl": 116712.64463000005,
+              "count": 459,
+              "wins": 459,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "PURR",
+              "total_pnl": 76927.62309999997,
+              "count": 801,
+              "wins": 801,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "ZEC",
+              "total_pnl": 51006.41173800001,
+              "count": 32,
+              "wins": 32,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "BNB",
+              "total_pnl": 22249.829921999997,
+              "count": 27,
+              "wins": 27,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "PUMP",
+              "total_pnl": 14413.048021999999,
+              "count": 23,
+              "wins": 23,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "NEAR",
+              "total_pnl": 14159.322147999997,
+              "count": 12,
+              "wins": 12,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "xyz:SILVER",
+              "total_pnl": 9553.014435,
+              "count": 13,
+              "wins": 13,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "ENA",
+              "total_pnl": 5836.959654,
+              "count": 6,
+              "wins": 6,
+              "win_rate": 1.0
+            }
+          ],
+          "last_trade_ms": 1794867912354
+        }
+      },
+      {
+        "address": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+        "display": "0x393d0b87ed",
+        "account_usd": 576984727.659923,
+        "all_time": {
+          "pnl": 278848766.649923,
+          "roi": 0.1559975641,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 58880511.222218,
+          "roi": 0.1047188226
+        },
+        "week": {
+          "pnl": 27124287.914925,
+          "roi": 0.0485024728
+        },
+        "day": {
+          "pnl": 8154.82404,
+          "roi": 1.41337e-05
+        },
+        "positions": [],
+        "trade_stats": {
+          "win_rate": null,
+          "trades": 0,
+          "avg_win": 0,
+          "avg_loss": 0,
+          "ev": 0,
+          "best_coins": []
+        }
+      },
+      {
+        "address": "0x4ec8fe22a531a96c8a846aaf5cbef73202649a80",
+        "display": "0x4ec8fe22a5",
+        "account_usd": 39600381.536913,
+        "all_time": {
+          "pnl": 259642135.206913,
+          "roi": 15409.1659688979,
+          "vlm": 15999.34
+        },
+        "month": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "week": {
+          "pnl": 3.111372,
+          "roi": 7.86e-08
+        },
+        "day": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "positions": [],
+        "trade_stats": {
+          "win_rate": null,
+          "trades": 0,
+          "avg_win": 0,
+          "avg_loss": 0,
+          "ev": 0,
+          "best_coins": []
+        }
+      },
+      {
+        "address": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+        "display": "0xecb63caa47",
+        "account_usd": 79651911.01808901,
+        "all_time": {
+          "pnl": 243004416.378089,
+          "roi": 2.4069405801,
+          "vlm": 348329847003.11005
+        },
+        "month": {
+          "pnl": 10043398.796841001,
+          "roi": 0.1142073216
+        },
+        "week": {
+          "pnl": -724788.0081730001,
+          "roi": -0.0084572792
+        },
+        "day": {
+          "pnl": -279101.125293,
+          "roi": -0.0033625103
+        },
+        "positions": [
+          {
+            "coin": "BTC",
+            "side": "SHORT",
+            "size": 385.64814,
+            "notional": 19107245.61,
+            "entry_px": 49545.8,
+            "upnl": -99186.25,
+            "margin": 960321.72,
+            "leverage": 20,
+            "lev_type": "cross",
+            "pct_of_account": 65.6
+          },
+          {
+            "coin": "SOL",
+            "side": "SHORT",
+            "size": 241601.12,
+            "notional": 14429796.01,
+            "entry_px": 59.7257,
+            "upnl": -163385.28,
+            "margin": 729659.54,
+            "leverage": 20,
+            "lev_type": "cross",
+            "pct_of_account": 49.5
+          },
+          {
+            "coin": "ETH",
+            "side": "SHORT",
+            "size": 4076.9999,
+            "notional": 6440966.75,
+            "entry_px": 1579.83,
+            "upnl": -51234.52,
+            "margin": 432814.31,
+            "leverage": 15,
+            "lev_type": "cross",
+            "pct_of_account": 22.1
+          },
+          {
+            "coin": "PUMP",
+            "side": "SHORT",
+            "size": 1875102164.0,
+            "notional": 5295288.51,
+            "entry_px": 0.002824,
+            "upnl": -603034.56,
+            "margin": 1966357.14,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 18.2
+          },
+          {
+            "coin": "ZEC",
+            "side": "SHORT",
+            "size": 4142.38,
+            "notional": 3356286.76,
+            "entry_px": 810.2315,
+            "upnl": 21588.13,
+            "margin": 666939.75,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 11.5
+          },
+          {
+            "coin": "DOGE",
+            "side": "SHORT",
+            "size": 41149419.0,
+            "notional": 2018831.65,
+            "entry_px": 0.049061,
+            "upnl": 9917.3,
+            "margin": 200891.46,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 6.9
+          },
+          {
+            "coin": "ENA",
+            "side": "SHORT",
+            "size": 14986862.0,
+            "notional": 1821488.22,
+            "entry_px": 0.121539,
+            "upnl": -123495.98,
+            "margin": 388998.99,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 6.2
+          },
+          {
+            "coin": "HYPE",
+            "side": "SHORT",
+            "size": 21089.44,
+            "notional": 1462544.23,
+            "entry_px": 69.3496,
+            "upnl": 8449.52,
+            "margin": 484698.6,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 5.0
+          },
+          {
+            "coin": "TAO",
+            "side": "SHORT",
+            "size": 7813.087,
+            "notional": 1300878.99,
+            "entry_px": 166.5,
+            "upnl": -155945.74,
+            "margin": 291365.64,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 4.5
+          },
+          {
+            "coin": "LTC",
+            "side": "SHORT",
+            "size": 26485.94,
+            "notional": 1119883.81,
+            "entry_px": 42.2822,
+            "upnl": -12573.01,
+            "margin": 113245.93,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 3.8
+          },
+          {
+            "coin": "VVV",
+            "side": "SHORT",
+            "size": 28734.99,
+            "notional": 948470.18,
+            "entry_px": 33.0075,
+            "upnl": 21364.51,
+            "margin": 309035.24,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 3.3
+          },
+          {
+            "coin": "LIT",
+            "side": "SHORT",
+            "size": 345768.0,
+            "notional": 863231.6,
+            "entry_px": 2.496563,
+            "upnl": -52189.02,
+            "margin": 305140.26,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 3.0
+          },
+          {
+            "coin": "TRX",
+            "side": "LONG",
+            "size": 3059312.0,
+            "notional": 858608.15,
+            "entry_px": 0.280654,
+            "upnl": 21004.25,
+            "margin": 87961.34,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 2.9
+          },
+          {
+            "coin": "XPL",
+            "side": "SHORT",
+            "size": 33218922.0,
+            "notional": 813332.09,
+            "entry_px": 0.024484,
+            "upnl": 7214.93,
+            "margin": 161224.72,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 2.8
+          },
+          {
+            "coin": "UNI",
+            "side": "SHORT",
+            "size": 189317.5,
+            "notional": 805561.11,
+            "entry_px": 4.25508,
+            "upnl": -80709.44,
+            "margin": 88627.09,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 2.8
+          },
+          {
+            "coin": "kPEPE",
+            "side": "SHORT",
+            "size": 169300309.0,
+            "notional": 655530.8,
+            "entry_px": 0.003872,
+            "upnl": 12232.87,
+            "margin": 64334.12,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 2.2
+          },
+          {
+            "coin": "CASHCAT",
+            "side": "SHORT",
+            "size": 13281068.0,
+            "notional": 647903.62,
+            "entry_px": 0.048784,
+            "upnl": -35626.72,
+            "margin": 227845.58,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 2.2
+          },
+          {
+            "coin": "VIRTUAL",
+            "side": "SHORT",
+            "size": 1834728.5,
+            "notional": 549189.28,
+            "entry_px": 0.29933,
+            "upnl": -38710.98,
+            "margin": 117580.41,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.9
+          },
+          {
+            "coin": "TIA",
+            "side": "SHORT",
+            "size": 2162133.5,
+            "notional": 536619.91,
+            "entry_px": 0.24819,
+            "upnl": 11679.34,
+            "margin": 104988.88,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.8
+          },
+          {
+            "coin": "ASTER",
+            "side": "SHORT",
+            "size": 1247519.0,
+            "notional": 529650.41,
+            "entry_px": 0.424563,
+            "upnl": 34560.07,
+            "margin": 165030.13,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 1.8
+          },
+          {
+            "coin": "XRP",
+            "side": "SHORT",
+            "size": 636392.0,
+            "notional": 512221.74,
+            "entry_px": 0.804884,
+            "upnl": -219.98,
+            "margin": 51244.19,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 1.8
+          },
+          {
+            "coin": "CRV",
+            "side": "SHORT",
+            "size": 3049386.2,
+            "notional": 410874.3,
+            "entry_px": 0.13474,
+            "upnl": -8082.01,
+            "margin": 41898.57,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 1.4
+          },
+          {
+            "coin": "PAXG",
+            "side": "LONG",
+            "size": 110.377,
+            "notional": 402500.77,
+            "entry_px": 3646.6,
+            "upnl": -3256.15,
+            "margin": 79848.93,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.4
+          },
+          {
+            "coin": "kBONK",
+            "side": "SHORT",
+            "size": 183170081.0,
+            "notional": 358097.51,
+            "entry_px": 0.001955,
+            "upnl": 3272.12,
+            "margin": 35498.36,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 1.2
+          },
+          {
+            "coin": "JUP",
+            "side": "LONG",
+            "size": 1751150.0,
+            "notional": 349114.52,
+            "entry_px": 0.199363,
+            "upnl": -5557.93,
+            "margin": 68711.62,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.2
+          },
+          {
+            "coin": "SUI",
+            "side": "LONG",
+            "size": 603534.1,
+            "notional": 345837.11,
+            "entry_px": 0.57302,
+            "upnl": 1133.96,
+            "margin": 34697.18,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 1.2
+          },
+          {
+            "coin": "MET",
+            "side": "SHORT",
+            "size": 1944808.0,
+            "notional": 312657.06,
+            "entry_px": 0.160765,
+            "upnl": 419.13,
+            "margin": 104079.64,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 1.1
+          },
+          {
+            "coin": "SPX",
+            "side": "SHORT",
+            "size": 1161994.8,
+            "notional": 295076.96,
+            "entry_px": 0.25394,
+            "upnl": -16228.25,
+            "margin": 62262.01,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.0
+          },
+          {
+            "coin": "ADA",
+            "side": "SHORT",
+            "size": 2282137.0,
+            "notional": 293206.68,
+            "entry_px": 0.128479,
+            "upnl": 3764.2,
+            "margin": 28944.34,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 1.0
+          },
+          {
+            "coin": "WLD",
+            "side": "LONG",
+            "size": 1118005.7,
+            "notional": 272692.77,
+            "entry_px": 0.24391,
+            "upnl": 11799.16,
+            "margin": 28449.89,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.9
+          },
+          {
+            "coin": "LDO",
+            "side": "SHORT",
+            "size": 1229326.8,
+            "notional": 259228.14,
+            "entry_px": 0.21087,
+            "upnl": -12288.49,
+            "margin": 54304.28,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.9
+          },
+          {
+            "coin": "PENGU",
+            "side": "SHORT",
+            "size": 70819821.0,
+            "notional": 233422.13,
+            "entry_px": 0.003296,
+            "upnl": 823.18,
+            "margin": 46528.62,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.8
+          },
+          {
+            "coin": "ONDO",
+            "side": "SHORT",
+            "size": 1362119.0,
+            "notional": 223034.73,
+            "entry_px": 0.163741,
+            "upnl": 12111.43,
+            "margin": 21092.41,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.8
+          },
+          {
+            "coin": "AVAX",
+            "side": "SHORT",
+            "size": 34660.18,
+            "notional": 203659.75,
+            "entry_px": 5.8759,
+            "upnl": 3500.48,
+            "margin": 20016.25,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.7
+          },
+          {
+            "coin": "EIGEN",
+            "side": "SHORT",
+            "size": 2432689.67,
+            "notional": 187803.64,
+            "entry_px": 0.0772,
+            "upnl": 18764.51,
+            "margin": 33814.39,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.6
+          },
+          {
+            "coin": "NEAR",
+            "side": "SHORT",
+            "size": 82159.1,
+            "notional": 183981.34,
+            "entry_px": 2.23933,
+            "upnl": 725.8,
+            "margin": 18325.59,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.6
+          },
+          {
+            "coin": "AAVE",
+            "side": "SHORT",
+            "size": 1838.45,
+            "notional": 173518.79,
+            "entry_px": 94.3832,
+            "upnl": -2092.85,
+            "margin": 17561.17,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.6
+          },
+          {
+            "coin": "BNB",
+            "side": "SHORT",
+            "size": 354.611,
+            "notional": 165568.23,
+            "entry_px": 466.901,
+            "upnl": -900.0,
+            "margin": 33293.72,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.6
+          },
+          {
+            "coin": "MELANIA",
+            "side": "LONG",
+            "size": 3197681.2,
+            "notional": 153424.74,
+            "entry_px": 0.04798,
+            "upnl": -16583.04,
+            "margin": 45620.25,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.5
+          },
+          {
+            "coin": "BCH",
+            "side": "SHORT",
+            "size": 838.525,
+            "notional": 152834.6,
+            "entry_px": 182.266,
+            "upnl": -3876.51,
+            "margin": 15671.19,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.5
+          },
+          {
+            "coin": "TRUMP",
+            "side": "LONG",
+            "size": 193334.9,
+            "notional": 147930.2,
+            "entry_px": 0.76515,
+            "upnl": -1146.37,
+            "margin": 14678.57,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.5
+          },
+          {
+            "coin": "WIF",
+            "side": "SHORT",
+            "size": 1178556.0,
+            "notional": 147101.47,
+            "entry_px": 0.124815,
+            "upnl": 13112.41,
+            "margin": 26798.01,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.5
+          },
+          {
+            "coin": "AVNT",
+            "side": "SHORT",
+            "size": 2725027.0,
+            "notional": 142339.06,
+            "entry_px": 0.052234,
+            "upnl": -832.02,
+            "margin": 28634.58,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.5
+          },
+          {
+            "coin": "SEI",
+            "side": "SHORT",
+            "size": 3840754.0,
+            "notional": 119086.42,
+            "entry_px": 0.031006,
+            "upnl": 2565.59,
+            "margin": 23304.93,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.4
+          },
+          {
+            "coin": "XLM",
+            "side": "LONG",
+            "size": 963536.0,
+            "notional": 112419.6,
+            "entry_px": 0.116674,
+            "upnl": -939.07,
+            "margin": 22296.22,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.4
+          },
+          {
+            "coin": "GRAM",
+            "side": "SHORT",
+            "size": 152903.0,
+            "notional": 111514.76,
+            "entry_px": 0.729317,
+            "upnl": 384.59,
+            "margin": 22226.04,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.4
+          },
+          {
+            "coin": "MON",
+            "side": "LONG",
+            "size": 12203911.0,
+            "notional": 106991.69,
+            "entry_px": 0.008767,
+            "upnl": 3907.7,
+            "margin": 36969.71,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.4
+          },
+          {
+            "coin": "PONS",
+            "side": "SHORT",
+            "size": 788962.0,
+            "notional": 104008.07,
+            "entry_px": 0.131829,
+            "upnl": 5963.98,
+            "margin": 32681.44,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.4
+          },
+          {
+            "coin": "SNX",
+            "side": "LONG",
+            "size": 697503.7,
+            "notional": 92774.97,
+            "entry_px": 0.13301,
+            "upnl": -11941.18,
+            "margin": 26946.89,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.3
+          },
+          {
+            "coin": "POPCAT",
+            "side": "SHORT",
+            "size": 3764484.0,
+            "notional": 92606.31,
+            "entry_px": 0.0246,
+            "upnl": 4765.46,
+            "margin": 29281.41,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.3
+          },
+          {
+            "coin": "LINK",
+            "side": "LONG",
+            "size": 10650.4,
+            "notional": 83458.13,
+            "entry_px": 7.83615,
+            "upnl": 523.4,
+            "margin": 8398.16,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.3
+          },
+          {
+            "coin": "ZRO",
+            "side": "LONG",
+            "size": 117337.4,
+            "notional": 75612.22,
+            "entry_px": 0.6444,
+            "upnl": -2996.31,
+            "margin": 14523.32,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.3
+          },
+          {
+            "coin": "kFLOKI",
+            "side": "SHORT",
+            "size": 3644380.0,
+            "notional": 55635.11,
+            "entry_px": 0.015266,
+            "upnl": 42.02,
+            "margin": 11119.0,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.2
+          },
+          {
+            "coin": "FARTCOIN",
+            "side": "SHORT",
+            "size": 652135.8,
+            "notional": 43145.3,
+            "entry_px": 0.06616,
+            "upnl": -437.64,
+            "margin": 14529.59,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.1
+          },
+          {
+            "coin": "ARB",
+            "side": "LONG",
+            "size": 346735.9,
+            "notional": 36559.83,
+            "entry_px": 0.10544,
+            "upnl": -305.51,
+            "margin": 3625.47,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.1
+          },
+          {
+            "coin": "MORPHO",
+            "side": "SHORT",
+            "size": 21342.2,
+            "notional": 33501.06,
+            "entry_px": 1.56971,
+            "upnl": -42.26,
+            "margin": 6708.71,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.1
+          },
+          {
+            "coin": "STRK",
+            "side": "SHORT",
+            "size": 468840.6,
+            "notional": 29654.17,
+            "entry_px": 0.06325,
+            "upnl": 317.43,
+            "margin": 9780.01,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.1
+          },
+          {
+            "coin": "2Z",
+            "side": "LONG",
+            "size": 2008489.0,
+            "notional": 27486.17,
+            "entry_px": 0.013685,
+            "upnl": -1518.56,
+            "margin": 8655.92,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.1
+          },
+          {
+            "coin": "AIXBT",
+            "side": "SHORT",
+            "size": 2130316.0,
+            "notional": 23064.93,
+            "entry_px": 0.010827,
+            "upnl": 364.41,
+            "margin": 7566.88,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.1
+          },
+          {
+            "coin": "PYTH",
+            "side": "LONG",
+            "size": 484152.0,
+            "notional": 19466.78,
+            "entry_px": 0.040208,
+            "upnl": -126.37,
+            "margin": 3868.08,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.1
+          },
+          {
+            "coin": "GRASS",
+            "side": "SHORT",
+            "size": 60831.7,
+            "notional": 19104.2,
+            "entry_px": 0.31405,
+            "upnl": 440.15,
+            "margin": 6221.46,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.1
+          },
+          {
+            "coin": "ATOM",
+            "side": "SHORT",
+            "size": 13324.2,
+            "notional": 12687.3,
+            "entry_px": 0.9522,
+            "upnl": 162.75,
+            "margin": 2504.95,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "USELESS",
+            "side": "LONG",
+            "size": 92089.0,
+            "notional": 11603.21,
+            "entry_px": 0.126,
+            "upnl": -30.44,
+            "margin": 3857.61,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "APT",
+            "side": "LONG",
+            "size": 18022.3,
+            "notional": 6205.08,
+            "entry_px": 0.3443,
+            "upnl": 15.56,
+            "margin": 622.13,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "STBL",
+            "side": "SHORT",
+            "size": 395322.0,
+            "notional": 5462.16,
+            "entry_px": 0.013817,
+            "upnl": 129.77,
+            "margin": 1777.5,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "WLFI",
+            "side": "SHORT",
+            "size": 261225.0,
+            "notional": 1725.39,
+            "entry_px": 0.006605,
+            "upnl": 8.08,
+            "margin": 343.51,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "MOODENG",
+            "side": "LONG",
+            "size": 245.0,
+            "notional": 23.19,
+            "entry_px": 0.094647,
+            "upnl": -17.26,
+            "margin": 1.98,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "GOAT",
+            "side": "LONG",
+            "size": 234.0,
+            "notional": 10.86,
+            "entry_px": 0.046428,
+            "upnl": -8.52,
+            "margin": 0.78,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "PURR",
+            "side": "LONG",
+            "size": 121.0,
+            "notional": 10.53,
+            "entry_px": 0.087038,
+            "upnl": -1.38,
+            "margin": 3.05,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "ETHFI",
+            "side": "LONG",
+            "size": 9.0,
+            "notional": 10.41,
+            "entry_px": 1.1562,
+            "upnl": -7.29,
+            "margin": 0.62,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "BERA",
+            "side": "LONG",
+            "size": 36.9,
+            "notional": 9.63,
+            "entry_px": 0.2609,
+            "upnl": -7.06,
+            "margin": 0.51,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "kSHIB",
+            "side": "SHORT",
+            "size": 584.0,
+            "notional": 8.53,
+            "entry_px": 0.014599,
+            "upnl": 6.66,
+            "margin": 0.19,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "KAITO",
+            "side": "LONG",
+            "size": 25.0,
+            "notional": 8.51,
+            "entry_px": 0.34043,
+            "upnl": -5.76,
+            "margin": 0.55,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "LAYER",
+            "side": "LONG",
+            "size": 6.0,
+            "notional": 6.85,
+            "entry_px": 1.141,
+            "upnl": -6.64,
+            "margin": 0.07,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "SOPH",
+            "side": "LONG",
+            "size": 112.0,
+            "notional": 6.01,
+            "entry_px": 0.053636,
+            "upnl": -5.94,
+            "margin": 0.02,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "0G",
+            "side": "LONG",
+            "size": 3.0,
+            "notional": 5.44,
+            "entry_px": 1.8125,
+            "upnl": -5.23,
+            "margin": 0.07,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "CHIP",
+            "side": "LONG",
+            "size": 132.0,
+            "notional": 4.05,
+            "entry_px": 0.03071,
+            "upnl": -1.42,
+            "margin": 0.88,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "ZORA",
+            "side": "LONG",
+            "size": 139.0,
+            "notional": 3.72,
+            "entry_px": 0.026761,
+            "upnl": -3.2,
+            "margin": 0.17,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "ME",
+            "side": "LONG",
+            "size": 2.1,
+            "notional": 3.15,
+            "entry_px": 1.5,
+            "upnl": -3.09,
+            "margin": 0.02,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "INJ",
+            "side": "SHORT",
+            "size": 0.4,
+            "notional": 3.13,
+            "entry_px": 7.83,
+            "upnl": 1.06,
+            "margin": 0.41,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "BOME",
+            "side": "SHORT",
+            "size": 5093.0,
+            "notional": 2.91,
+            "entry_px": 0.000572,
+            "upnl": 0.74,
+            "margin": 0.72,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "USUAL",
+            "side": "LONG",
+            "size": 17.7,
+            "notional": 2.69,
+            "entry_px": 0.15174,
+            "upnl": -2.51,
+            "margin": 0.06,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "STX",
+            "side": "SHORT",
+            "size": 4.1,
+            "notional": 2.47,
+            "entry_px": 0.6031,
+            "upnl": 1.73,
+            "margin": 0.15,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "TURBO",
+            "side": "LONG",
+            "size": 853.0,
+            "notional": 2.24,
+            "entry_px": 0.002621,
+            "upnl": -1.85,
+            "margin": 0.13,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          }
+        ],
+        "trade_stats": {
+          "win_rate": 34.5,
+          "trades": 647,
+          "wins": 223,
+          "losses": 424,
+          "avg_win_usd": 2.25,
+          "avg_loss_usd": -40.8,
+          "ev_per_trade": -25.96,
+          "total_pnl_fills": -16797.08,
+          "best_coins": [
+            {
+              "coin": "kPEPE",
+              "total_pnl": 109.506214,
+              "count": 19,
+              "wins": 19,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "xyz:ANT",
+              "total_pnl": 66.80001200000008,
+              "count": 102,
+              "wins": 80,
+              "win_rate": 0.7843137254901961
+            },
+            {
+              "coin": "ADA",
+              "total_pnl": 54.552937,
+              "count": 9,
+              "wins": 9,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "xyz:GOOGL",
+              "total_pnl": 40.244240000000005,
+              "count": 19,
+              "wins": 19,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "xyz:MSTR",
+              "total_pnl": 36.097688,
+              "count": 2,
+              "wins": 2,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "ASTER",
+              "total_pnl": 35.428126,
+              "count": 1,
+              "wins": 1,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "DOGE",
+              "total_pnl": 32.437193,
+              "count": 3,
+              "wins": 3,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "ZEC",
+              "total_pnl": 30.585918,
+              "count": 1,
+              "wins": 1,
+              "win_rate": 1.0
+            }
+          ],
+          "last_trade_ms": 1798375649621
+        }
+      },
+      {
+        "address": "0xb83de012dba672c76a7dbbbf3e459cb59d7d6e36",
+        "display": "0xb83de012db",
+        "account_usd": 3952.396919,
+        "all_time": {
+          "pnl": 241242262.93653,
+          "roi": 1.7004146731,
+          "vlm": 6744655046.99
+        },
+        "month": {
+          "pnl": 434.508399,
+          "roi": 0.1202086895
+        },
+        "week": {
+          "pnl": 74.309345,
+          "roi": 0.0186921071
+        },
+        "day": {
+          "pnl": -17.149764,
+          "roi": -0.0042169144
+        },
+        "positions": [],
+        "trade_stats": {
+          "win_rate": 100.0,
+          "trades": 1959,
+          "wins": 1959,
+          "losses": 0,
+          "avg_win_usd": 1223.21,
+          "avg_loss_usd": 0,
+          "ev_per_trade": 1223.21,
+          "total_pnl_fills": 2396264.05,
+          "best_coins": [
+            {
+              "coin": "WLD",
+              "total_pnl": 2396264.046349995,
+              "count": 1959,
+              "wins": 1959,
+              "win_rate": 1.0
+            }
+          ],
+          "last_trade_ms": 1794944485673
+        }
+      },
+      {
+        "address": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+        "display": "BobbyBigSize",
+        "account_usd": 43220535.75659499,
+        "all_time": {
+          "pnl": 201909352.296595,
+          "roi": 3.0125236531,
+          "vlm": 25011556601.859997
+        },
+        "month": {
+          "pnl": 19038455.550735,
+          "roi": 0.4894408192
+        },
+        "week": {
+          "pnl": -5105856.204108,
+          "roi": -0.1004947875
+        },
+        "day": {
+          "pnl": -1215072.946893,
+          "roi": -0.0277833014
+        },
+        "positions": [
+          {
+            "coin": "BTC",
+            "side": "SHORT",
+            "size": 1631.07146,
+            "notional": 75929475.5,
+            "entry_px": 46551.9,
+            "upnl": -5302631.27,
+            "margin": 2707741.73,
+            "leverage": 30,
+            "lev_type": "cross",
+            "pct_of_account": 385.3
+          },
+          {
+            "coin": "SOL",
+            "side": "SHORT",
+            "size": 209067.83,
+            "notional": 12608567.23,
+            "entry_px": 60.3085,
+            "upnl": -19546.47,
+            "margin": 631405.75,
+            "leverage": 20,
+            "lev_type": "cross",
+            "pct_of_account": 64.0
+          },
+          {
+            "coin": "HYPE",
+            "side": "LONG",
+            "size": 143099.27,
+            "notional": 9757910.6,
+            "entry_px": 68.1898,
+            "upnl": 108635.79,
+            "margin": 1973310.31,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 49.5
+          },
+          {
+            "coin": "ZEC",
+            "side": "LONG",
+            "size": 8257.82,
+            "notional": 6613650.88,
+            "entry_px": 800.8955,
+            "upnl": 34059.23,
+            "margin": 1329542.05,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 33.6
+          },
+          {
+            "coin": "XRP",
+            "side": "LONG",
+            "size": 5912371.0,
+            "notional": 4561530.21,
+            "entry_px": 0.771523,
+            "upnl": 199287.4,
+            "margin": 238040.93,
+            "leverage": 20,
+            "lev_type": "cross",
+            "pct_of_account": 23.1
+          },
+          {
+            "coin": "ETH",
+            "side": "LONG",
+            "size": 2278.3893,
+            "notional": 3580169.81,
+            "entry_px": 1571.36,
+            "upnl": 47918.52,
+            "margin": 145124.28,
+            "leverage": 25,
+            "lev_type": "cross",
+            "pct_of_account": 18.2
+          },
+          {
+            "coin": "XMR",
+            "side": "LONG",
+            "size": 7896.062,
+            "notional": 2802936.19,
+            "entry_px": 354.979,
+            "upnl": 276211.14,
+            "margin": 615829.67,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 14.2
+          },
+          {
+            "coin": "WLD",
+            "side": "SHORT",
+            "size": 5951038.4,
+            "notional": 1741630.9,
+            "entry_px": 0.29266,
+            "upnl": 227284.85,
+            "margin": 151436.07,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 8.8
+          },
+          {
+            "coin": "LIT",
+            "side": "LONG",
+            "size": 535853.0,
+            "notional": 1334671.57,
+            "entry_px": 2.490742,
+            "upnl": 83998.93,
+            "margin": 283734.16,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 6.8
+          },
+          {
+            "coin": "ASTER",
+            "side": "SHORT",
+            "size": 830322.0,
+            "notional": 646347.55,
+            "entry_px": 0.77843,
+            "upnl": 316826.14,
+            "margin": 65904.32,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 3.3
+          },
+          {
+            "coin": "DOGE",
+            "side": "SHORT",
+            "size": 11090983.0,
+            "notional": 542138.34,
+            "entry_px": 0.048881,
+            "upnl": 680.15,
+            "margin": 54146.18,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 2.8
+          },
+          {
+            "coin": "XPL",
+            "side": "SHORT",
+            "size": 5058790.0,
+            "notional": 425975.41,
+            "entry_px": 0.084205,
+            "upnl": 303216.92,
+            "margin": 24552.33,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 2.2
+          },
+          {
+            "coin": "PUMP",
+            "side": "SHORT",
+            "size": 88532548.0,
+            "notional": 408046.51,
+            "entry_px": 0.004609,
+            "upnl": 129597.12,
+            "margin": 27852.34,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 2.1
+          },
+          {
+            "coin": "MON",
+            "side": "SHORT",
+            "size": 13176347.0,
+            "notional": 358528.4,
+            "entry_px": 0.02721,
+            "upnl": 238785.06,
+            "margin": 23949.33,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.8
+          },
+          {
+            "coin": "BNB",
+            "side": "SHORT",
+            "size": 469.711,
+            "notional": 356242.44,
+            "entry_px": 758.429,
+            "upnl": 135741.61,
+            "margin": 22050.11,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 1.8
+          },
+          {
+            "coin": "AVAX",
+            "side": "LONG",
+            "size": 26309.1,
+            "notional": 218904.87,
+            "entry_px": 8.3205,
+            "upnl": -66971.87,
+            "margin": 15193.51,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 1.1
+          },
+          {
+            "coin": "NEAR",
+            "side": "LONG",
+            "size": 70766.9,
+            "notional": 162402.96,
+            "entry_px": 2.2949,
+            "upnl": -4557.74,
+            "margin": 15784.56,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.8
+          },
+          {
+            "coin": "kPEPE",
+            "side": "SHORT",
+            "size": 36262913.0,
+            "notional": 158904.08,
+            "entry_px": 0.004382,
+            "upnl": 21106.63,
+            "margin": 13779.91,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.8
+          },
+          {
+            "coin": "GOAT",
+            "side": "SHORT",
+            "size": 327719.0,
+            "notional": 156845.0,
+            "entry_px": 0.478596,
+            "upnl": 153568.92,
+            "margin": 1092.07,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.8
+          },
+          {
+            "coin": "ONDO",
+            "side": "SHORT",
+            "size": 241204.0,
+            "notional": 129613.62,
+            "entry_px": 0.537361,
+            "upnl": 92263.29,
+            "margin": 3735.04,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.7
+          },
+          {
+            "coin": "ZRO",
+            "side": "SHORT",
+            "size": 89716.2,
+            "notional": 104860.29,
+            "entry_px": 1.1688,
+            "upnl": 49337.69,
+            "margin": 11104.53,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.5
+          },
+          {
+            "coin": "INJ",
+            "side": "SHORT",
+            "size": 14229.5,
+            "notional": 88070.93,
+            "entry_px": 6.18932,
+            "upnl": 14413.42,
+            "margin": 14731.52,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.4
+          },
+          {
+            "coin": "UNI",
+            "side": "SHORT",
+            "size": 10440.0,
+            "notional": 48340.75,
+            "entry_px": 4.63034,
+            "upnl": -533.04,
+            "margin": 4887.38,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.2
+          },
+          {
+            "coin": "GRAM",
+            "side": "SHORT",
+            "size": 36567.0,
+            "notional": 47355.87,
+            "entry_px": 1.295044,
+            "upnl": 20778.91,
+            "margin": 5315.39,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.2
+          },
+          {
+            "coin": "ADA",
+            "side": "SHORT",
+            "size": 26179.0,
+            "notional": 14385.96,
+            "entry_px": 0.549523,
+            "upnl": 11065.7,
+            "margin": 332.03,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.1
+          },
+          {
+            "coin": "PONS",
+            "side": "LONG",
+            "size": 14517.0,
+            "notional": 8527.53,
+            "entry_px": 0.587417,
+            "upnl": -6723.52,
+            "margin": 601.34,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "LTC",
+            "side": "SHORT",
+            "size": 103.62,
+            "notional": 5896.1,
+            "entry_px": 56.9012,
+            "upnl": 1465.63,
+            "margin": 443.05,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "FARTCOIN",
+            "side": "SHORT",
+            "size": 64474.4,
+            "notional": 5753.05,
+            "entry_px": 0.08923,
+            "upnl": 1443.91,
+            "margin": 861.89,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "PENGU",
+            "side": "LONG",
+            "size": 129017.0,
+            "notional": 3639.7,
+            "entry_px": 0.028211,
+            "upnl": -3215.88,
+            "margin": 84.76,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "LINEA",
+            "side": "SHORT",
+            "size": 126660.0,
+            "notional": 3505.82,
+            "entry_px": 0.027679,
+            "upnl": 3292.72,
+            "margin": 71.06,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "POPCAT",
+            "side": "SHORT",
+            "size": 4674.0,
+            "notional": 1009.39,
+            "entry_px": 0.215958,
+            "upnl": 900.32,
+            "margin": 36.36,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "WIF",
+            "side": "SHORT",
+            "size": 1226.0,
+            "notional": 961.57,
+            "entry_px": 0.784313,
+            "upnl": 822.18,
+            "margin": 27.88,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "TAO",
+            "side": "LONG",
+            "size": 2.19,
+            "notional": 679.21,
+            "entry_px": 310.142,
+            "upnl": -270.86,
+            "margin": 81.67,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "ENA",
+            "side": "SHORT",
+            "size": 1810.0,
+            "notional": 285.71,
+            "entry_px": 0.15785,
+            "upnl": 50.81,
+            "margin": 23.49,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          },
+          {
+            "coin": "VVV",
+            "side": "LONG",
+            "size": 2.2,
+            "notional": 67.83,
+            "entry_px": 30.831,
+            "upnl": 3.15,
+            "margin": 23.66,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.0
+          }
+        ],
+        "trade_stats": {
+          "win_rate": 88.3,
+          "trades": 1253,
+          "wins": 1107,
+          "losses": 146,
+          "avg_win_usd": 14.59,
+          "avg_loss_usd": -350.39,
+          "ev_per_trade": -27.94,
+          "total_pnl_fills": -35002.93,
+          "best_coins": [
+            {
+              "coin": "ZEC",
+              "total_pnl": 9565.721544000013,
+              "count": 838,
+              "wins": 838,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "XMR",
+              "total_pnl": 3338.8662170000002,
+              "count": 138,
+              "wins": 138,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "XRP",
+              "total_pnl": 1541.05832,
+              "count": 21,
+              "wins": 21,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "ETH",
+              "total_pnl": 1355.0010939999997,
+              "count": 38,
+              "wins": 38,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "HYPE",
+              "total_pnl": 353.1414930000001,
+              "count": 67,
+              "wins": 67,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "DOGE",
+              "total_pnl": 0.8818460000000001,
+              "count": 6,
+              "wins": 5,
+              "win_rate": 0.8333333333333334
+            },
+            {
+              "coin": "xyz:GOLD",
+              "total_pnl": -0.40005199999999996,
+              "count": 2,
+              "wins": 0,
+              "win_rate": 0.0
+            },
+            {
+              "coin": "NEAR",
+              "total_pnl": -799.5330599999999,
+              "count": 90,
+              "wins": 0,
+              "win_rate": 0.0
+            }
+          ],
+          "last_trade_ms": 1798375634665
+        }
+      },
+      {
+        "address": "0x9794bbbc222b6b93c1417d01aa1ff06d42e5333b",
+        "display": "SMARTEST",
+        "account_usd": 53.935258,
+        "all_time": {
+          "pnl": 144136376.215258,
+          "roi": 7.5867175103,
+          "vlm": 26418469.16
+        },
+        "month": {
+          "pnl": 4.587907,
+          "roi": 0.04587907
+        },
+        "week": {
+          "pnl": 2.063176,
+          "roi": 0.02063176
+        },
+        "day": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "positions": [],
+        "trade_stats": {
+          "win_rate": null,
+          "trades": 0,
+          "avg_win": 0,
+          "avg_loss": 0,
+          "ev": 0,
+          "best_coins": []
+        }
+      },
+      {
+        "address": "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303",
+        "display": "0xdfc24b077b",
+        "account_usd": 140171721.881003,
+        "all_time": {
+          "pnl": 141989729.881003,
+          "roi": 0.2690888671,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 814543.031164,
+          "roi": 0.0050954248
+        },
+        "week": {
+          "pnl": 447252.308855,
+          "roi": 0.0032009324
+        },
+        "day": {
+          "pnl": 16053.004485,
+          "roi": 0.000114536
+        },
+        "positions": [],
+        "trade_stats": {
+          "win_rate": null,
+          "trades": 0,
+          "avg_win": 0,
+          "avg_loss": 0,
+          "ev": 0,
+          "best_coins": []
+        }
+      },
+      {
+        "address": "0x880ac484a1743862989a441d6d867238c7aa311c",
+        "display": "x.com/SilkBtc",
+        "account_usd": 298498.378949,
+        "all_time": {
+          "pnl": 123536826.058949,
+          "roi": 1.7884895356,
+          "vlm": 6888630606.74
+        },
+        "month": {
+          "pnl": 159691.368293,
+          "roi": 0.061302857
+        },
+        "week": {
+          "pnl": 146803.176489,
+          "roi": 0.0560778461
+        },
+        "day": {
+          "pnl": 4718.437846,
+          "roi": 0.0017096217
+        },
+        "positions": [
+          {
+            "coin": "BTC",
+            "side": "SHORT",
+            "size": 0.17735,
+            "notional": 8247.13,
+            "entry_px": 46502.0,
+            "upnl": -585.43,
+            "margin": 802.96,
+            "leverage": 11,
+            "lev_type": "cross",
+            "pct_of_account": 686.1
+          },
+          {
+            "coin": "XMR",
+            "side": "LONG",
+            "size": 2.61,
+            "notional": 814.23,
+            "entry_px": 311.964,
+            "upnl": 203.57,
+            "margin": 203.56,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 67.7
+          },
+          {
+            "coin": "ZEC",
+            "side": "SHORT",
+            "size": 0.45,
+            "notional": 424.86,
+            "entry_px": 944.136,
+            "upnl": 62.6,
+            "margin": 36.23,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 35.3
+          },
+          {
+            "coin": "SOL",
+            "side": "SHORT",
+            "size": 6.3,
+            "notional": 372.06,
+            "entry_px": 59.057,
+            "upnl": -8.47,
+            "margin": 34.59,
+            "leverage": 11,
+            "lev_type": "cross",
+            "pct_of_account": 31.0
+          },
+          {
+            "coin": "kPEPE",
+            "side": "SHORT",
+            "size": 56299.0,
+            "notional": 280.59,
+            "entry_px": 0.004984,
+            "upnl": 66.66,
+            "margin": 21.39,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 23.3
+          },
+          {
+            "coin": "ZRO",
+            "side": "SHORT",
+            "size": 158.2,
+            "notional": 253.18,
+            "entry_px": 1.6004,
+            "upnl": 155.28,
+            "margin": 19.58,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 21.1
+          },
+          {
+            "coin": "HYPE",
+            "side": "LONG",
+            "size": 0.22,
+            "notional": 14.18,
+            "entry_px": 64.432,
+            "upnl": 0.99,
+            "margin": 1.9,
+            "leverage": 8,
+            "lev_type": "cross",
+            "pct_of_account": 1.2
+          },
+          {
+            "coin": "PUMP",
+            "side": "SHORT",
+            "size": 741.0,
+            "notional": 4.31,
+            "entry_px": 0.005818,
+            "upnl": 1.98,
+            "margin": 0.47,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.4
+          }
+        ],
+        "trade_stats": {
+          "win_rate": 69.8,
+          "trades": 1212,
+          "wins": 846,
+          "losses": 366,
+          "avg_win_usd": 39.21,
+          "avg_loss_usd": -14.11,
+          "ev_per_trade": 23.11,
+          "total_pnl_fills": 28008.43,
+          "best_coins": [
+            {
+              "coin": "SOL",
+              "total_pnl": 14770.050510000014,
+              "count": 242,
+              "wins": 242,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "BTC",
+              "total_pnl": 12906.790726000001,
+              "count": 133,
+              "wins": 133,
+              "win_rate": 1.0
+            },
+            {
+              "coin": "xyz:NBIS",
+              "total_pnl": 3056.2515480000034,
+              "count": 469,
+              "wins": 236,
+              "win_rate": 0.5031982942430704
+            },
+            {
+              "coin": "xyz:INTC",
+              "total_pnl": 312.2141909999997,
+              "count": 249,
+              "wins": 194,
+              "win_rate": 0.7791164658634538
+            },
+            {
+              "coin": "xyz:GOOGL",
+              "total_pnl": -3036.877024,
+              "count": 119,
+              "wins": 41,
+              "win_rate": 0.3445378151260504
+            }
+          ],
+          "last_trade_ms": 1798364598443
+        }
+      },
+      {
+        "address": "0x20c2d95a3dfdca9e9ad12794d5fa6fad99da44f5",
+        "display": "0x20c2d95a3d",
+        "account_usd": 2.439788,
+        "all_time": {
+          "pnl": 122544571.01978801,
+          "roi": 1.1416696208,
+          "vlm": 1534574048.57
+        },
+        "month": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "week": {
+          "pnl": 0.057377,
+          "roi": 0.000114754
+        },
+        "day": {
+          "pnl": 0.040474,
+          "roi": 8.0948e-05
+        },
+        "positions": [],
+        "trade_stats": {
+          "win_rate": 100.0,
+          "trades": 2000,
+          "wins": 2000,
+          "losses": 0,
+          "avg_win_usd": 520.56,
+          "avg_loss_usd": 0,
+          "ev_per_trade": 520.56,
+          "total_pnl_fills": 1041128.35,
+          "best_coins": [
+            {
+              "coin": "ETH",
+              "total_pnl": 1041128.3543419988,
+              "count": 2000,
+              "wins": 2000,
+              "win_rate": 1.0
+            }
+          ],
+          "last_trade_ms": 1779141572337
+        }
+      },
+      {
+        "address": "0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf",
+        "display": "0x87f9cd15f5",
+        "account_usd": 98138570.54599899,
+        "all_time": {
+          "pnl": 122505361.25599897,
+          "roi": 0.4779739457,
+          "vlm": 664330508856.8903
+        },
+        "month": {
+          "pnl": 20934599.834916998,
+          "roi": 0.1305845191
+        },
+        "week": {
+          "pnl": -3764162.029559001,
+          "roi": -0.0313720698
+        },
+        "day": {
+          "pnl": -1534731.9310829996,
+          "roi": -0.0235889602
+        },
+        "positions": [],
+        "trade_stats": {}
+      },
+      {
+        "address": "0x45d26f28196d226497130c4bac709d808fed4029",
+        "display": "0x45d26f2819",
+        "account_usd": 42902043.849536,
+        "all_time": {
+          "pnl": 110232739.259536,
+          "roi": 2.3390869062,
+          "vlm": 775281055.01
+        },
+        "month": {
+          "pnl": 7741643.555401,
+          "roi": 0.1584357614
+        },
+        "week": {
+          "pnl": -3221181.755253,
+          "roi": -0.0698386055
+        },
+        "day": {
+          "pnl": -282800.607035,
+          "roi": -0.014298611
+        },
+        "positions": [
+          {
+            "coin": "ETH",
+            "side": "SHORT",
+            "size": 13950.0,
+            "notional": 34088220.0,
+            "entry_px": 2443.6,
+            "upnl": 11874302.46,
+            "margin": 1110699.0,
+            "leverage": 20,
+            "lev_type": "cross",
+            "pct_of_account": 292.2
+          },
+          {
+            "coin": "BTC",
+            "side": "SHORT",
+            "size": 400.0,
+            "notional": 30800600.0,
+            "entry_px": 77001.5,
+            "upnl": 10879438.7,
+            "margin": 996060.0,
+            "leverage": 20,
+            "lev_type": "cross",
+            "pct_of_account": 264.1
+          },
+          {
+            "coin": "HYPE",
+            "side": "SHORT",
+            "size": 433080.0,
+            "notional": 12469455.9,
+            "entry_px": 28.7925,
+            "upnl": -17390958.23,
+            "margin": 2986043.29,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 106.9
+          },
+          {
+            "coin": "PUMP",
+            "side": "SHORT",
+            "size": 1277810000.0,
+            "notional": 6024874.15,
+            "entry_px": 0.004715,
+            "upnl": 2005621.21,
+            "margin": 1339996.75,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 51.7
+          },
+          {
+            "coin": "FARTCOIN",
+            "side": "SHORT",
+            "size": 7341700.0,
+            "notional": 4671817.38,
+            "entry_px": 0.63634,
+            "upnl": 4181163.88,
+            "margin": 98143.85,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 40.1
+          },
+          {
+            "coin": "ZEC",
+            "side": "SHORT",
+            "size": 5227.0,
+            "notional": 4356377.81,
+            "entry_px": 833.4375,
+            "upnl": 148538.43,
+            "margin": 841567.91,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 37.3
+          },
+          {
+            "coin": "ENA",
+            "side": "SHORT",
+            "size": 7000000.0,
+            "notional": 3646503.0,
+            "entry_px": 0.520929,
+            "upnl": 2738043.14,
+            "margin": 90846.0,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 31.3
+          },
+          {
+            "coin": "XRP",
+            "side": "SHORT",
+            "size": 2403000.0,
+            "notional": 3564119.99,
+            "entry_px": 1.483196,
+            "upnl": 1629152.92,
+            "margin": 96748.38,
+            "leverage": 20,
+            "lev_type": "cross",
+            "pct_of_account": 30.6
+          },
+          {
+            "coin": "NEAR",
+            "side": "SHORT",
+            "size": 909400.0,
+            "notional": 2966144.51,
+            "entry_px": 3.26165,
+            "upnl": 937733.2,
+            "margin": 202841.67,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 25.4
+          },
+          {
+            "coin": "SOL",
+            "side": "SHORT",
+            "size": 29220.0,
+            "notional": 2725773.09,
+            "entry_px": 93.2845,
+            "upnl": 960829.54,
+            "margin": 88247.32,
+            "leverage": 20,
+            "lev_type": "cross",
+            "pct_of_account": 23.4
+          },
+          {
+            "coin": "DOGE",
+            "side": "SHORT",
+            "size": 28166000.0,
+            "notional": 2688247.54,
+            "entry_px": 0.095443,
+            "upnl": 1313205.43,
+            "margin": 137506.41,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 23.0
+          },
+          {
+            "coin": "LINK",
+            "side": "SHORT",
+            "size": 195500.0,
+            "notional": 2256482.5,
+            "entry_px": 11.54211,
+            "upnl": 714907.28,
+            "margin": 154157.61,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 19.3
+          },
+          {
+            "coin": "AAVE",
+            "side": "SHORT",
+            "size": 15721.0,
+            "notional": 1861389.98,
+            "entry_px": 118.4015,
+            "upnl": 359696.11,
+            "margin": 150169.51,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 16.0
+          },
+          {
+            "coin": "UNI",
+            "side": "SHORT",
+            "size": 131000.0,
+            "notional": 1054605.02,
+            "entry_px": 8.05042,
+            "upnl": 441342.49,
+            "margin": 61326.34,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 9.0
+          },
+          {
+            "coin": "2Z",
+            "side": "SHORT",
+            "size": 1526000.0,
+            "notional": 951982.89,
+            "entry_px": 0.623842,
+            "upnl": 932253.53,
+            "margin": 6576.55,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 8.2
+          },
+          {
+            "coin": "MON",
+            "side": "SHORT",
+            "size": 28000000.0,
+            "notional": 852152.0,
+            "entry_px": 0.030434,
+            "upnl": 597709.02,
+            "margin": 50892.8,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 7.3
+          },
+          {
+            "coin": "MOODENG",
+            "side": "SHORT",
+            "size": 1796000.0,
+            "notional": 846661.34,
+            "entry_px": 0.471415,
+            "upnl": 803226.67,
+            "margin": 14478.75,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 7.3
+          },
+          {
+            "coin": "ONDO",
+            "side": "SHORT",
+            "size": 1805000.0,
+            "notional": 809289.8,
+            "entry_px": 0.44836,
+            "upnl": 529786.13,
+            "margin": 27950.42,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 6.9
+          },
+          {
+            "coin": "ZRO",
+            "side": "SHORT",
+            "size": 571400.0,
+            "notional": 746985.51,
+            "entry_px": 1.30729,
+            "upnl": 393363.49,
+            "margin": 70724.46,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 6.4
+          },
+          {
+            "coin": "CASHCAT",
+            "side": "SHORT",
+            "size": 5600517.0,
+            "notional": 652113.0,
+            "entry_px": 0.116438,
+            "upnl": 363876.02,
+            "margin": 1625205.01,
+            "leverage": 3,
+            "lev_type": "isolated",
+            "pct_of_account": 5.6
+          },
+          {
+            "coin": "TAO",
+            "side": "SHORT",
+            "size": 1890.0,
+            "notional": 608039.46,
+            "entry_px": 321.714,
+            "upnl": 255631.79,
+            "margin": 70481.88,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 5.2
+          },
+          {
+            "coin": "AVAX",
+            "side": "SHORT",
+            "size": 9870.0,
+            "notional": 488110.98,
+            "entry_px": 49.454,
+            "upnl": 431112.14,
+            "margin": 5699.93,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 4.2
+          },
+          {
+            "coin": "kPEPE",
+            "side": "SHORT",
+            "size": 128400000.0,
+            "notional": 487920.0,
+            "entry_px": 0.0038,
+            "upnl": 124.14,
+            "margin": 48792.0,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 4.2
+          },
+          {
+            "coin": "ARB",
+            "side": "SHORT",
+            "size": 499000.0,
+            "notional": 482423.22,
+            "entry_px": 0.96678,
+            "upnl": 430247.97,
+            "margin": 5217.54,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 4.1
+          },
+          {
+            "coin": "kSHIB",
+            "side": "SHORT",
+            "size": 19075000.0,
+            "notional": 284274.72,
+            "entry_px": 0.014903,
+            "upnl": 223459.22,
+            "margin": 6083.02,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 2.4
+          },
+          {
+            "coin": "ATOM",
+            "side": "SHORT",
+            "size": 24600.0,
+            "notional": 250268.1,
+            "entry_px": 10.1735,
+            "upnl": 227144.56,
+            "margin": 4624.8,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 2.1
+          },
+          {
+            "coin": "VVV",
+            "side": "SHORT",
+            "size": 15800.0,
+            "notional": 233410.24,
+            "entry_px": 14.7728,
+            "upnl": -276360.27,
+            "margin": 169923.73,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 2.0
+          },
+          {
+            "coin": "SPX",
+            "side": "SHORT",
+            "size": 139500.0,
+            "notional": 233204.94,
+            "entry_px": 1.67172,
+            "upnl": 195831.88,
+            "margin": 7474.69,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 2.0
+          },
+          {
+            "coin": "VIRTUAL",
+            "side": "SHORT",
+            "size": 94500.0,
+            "notional": 220577.18,
+            "entry_px": 2.33415,
+            "upnl": 190297.04,
+            "margin": 6056.13,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.9
+          },
+          {
+            "coin": "XPL",
+            "side": "SHORT",
+            "size": 2100000.0,
+            "notional": 218691.9,
+            "entry_px": 0.104139,
+            "upnl": 167731.59,
+            "margin": 10192.14,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.9
+          },
+          {
+            "coin": "CRV",
+            "side": "SHORT",
+            "size": 267400.0,
+            "notional": 215970.96,
+            "entry_px": 0.80767,
+            "upnl": 179230.42,
+            "margin": 3674.08,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 1.9
+          },
+          {
+            "coin": "STX",
+            "side": "SHORT",
+            "size": 100800.0,
+            "notional": 204446.59,
+            "entry_px": 2.02824,
+            "upnl": 186243.59,
+            "margin": 3640.69,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.8
+          },
+          {
+            "coin": "PENGU",
+            "side": "SHORT",
+            "size": 6993000.0,
+            "notional": 201636.16,
+            "entry_px": 0.028834,
+            "upnl": 178665.61,
+            "margin": 4594.4,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.7
+          },
+          {
+            "coin": "OP",
+            "side": "SHORT",
+            "size": 76500.0,
+            "notional": 173117.97,
+            "entry_px": 2.26298,
+            "upnl": 168236.82,
+            "margin": 976.29,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.5
+          },
+          {
+            "coin": "FIL",
+            "side": "SHORT",
+            "size": 19600.0,
+            "notional": 154995.04,
+            "entry_px": 7.90791,
+            "upnl": 146294.28,
+            "margin": 1740.17,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.3
+          },
+          {
+            "coin": "POL",
+            "side": "SHORT",
+            "size": 176000.0,
+            "notional": 126578.5,
+            "entry_px": 0.719196,
+            "upnl": 116584.25,
+            "margin": 1998.87,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.1
+          },
+          {
+            "coin": "kFLOKI",
+            "side": "SHORT",
+            "size": 515000.0,
+            "notional": 118775.48,
+            "entry_px": 0.230632,
+            "upnl": 110919.22,
+            "margin": 1571.27,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 1.0
+          },
+          {
+            "coin": "BNB",
+            "side": "SHORT",
+            "size": 128.0,
+            "notional": 89258.88,
+            "entry_px": 697.335,
+            "upnl": 29170.59,
+            "margin": 6008.83,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.8
+          },
+          {
+            "coin": "SEI",
+            "side": "SHORT",
+            "size": 140000.0,
+            "notional": 82564.86,
+            "entry_px": 0.589749,
+            "upnl": 78317.53,
+            "margin": 849.49,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.7
+          },
+          {
+            "coin": "INIT",
+            "side": "SHORT",
+            "size": 100000.0,
+            "notional": 81028.8,
+            "entry_px": 0.810288,
+            "upnl": 57011.8,
+            "margin": 8005.67,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.7
+          },
+          {
+            "coin": "ETHFI",
+            "side": "SHORT",
+            "size": 117000.0,
+            "notional": 70627.05,
+            "entry_px": 0.60365,
+            "upnl": 30088.68,
+            "margin": 8107.87,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 0.6
+          },
+          {
+            "coin": "ASTER",
+            "side": "SHORT",
+            "size": 100000.0,
+            "notional": 69120.0,
+            "entry_px": 0.6912,
+            "upnl": 29434.07,
+            "margin": 13228.67,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.6
+          },
+          {
+            "coin": "kBONK",
+            "side": "SHORT",
+            "size": 2380000.0,
+            "notional": 59112.06,
+            "entry_px": 0.024837,
+            "upnl": 54500.9,
+            "margin": 461.24,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.5
+          },
+          {
+            "coin": "TRX",
+            "side": "SHORT",
+            "size": 184000.0,
+            "notional": 58306.66,
+            "entry_px": 0.316884,
+            "upnl": 5403.09,
+            "margin": 5290.37,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 0.5
+          },
+          {
+            "coin": "CHIP",
+            "side": "SHORT",
+            "size": 397500.0,
+            "notional": 31331.75,
+            "entry_px": 0.078822,
+            "upnl": 23393.84,
+            "margin": 2646.03,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.3
+          },
+          {
+            "coin": "SYRUP",
+            "side": "SHORT",
+            "size": 30000.0,
+            "notional": 16476.03,
+            "entry_px": 0.549201,
+            "upnl": 14351.78,
+            "margin": 708.09,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.1
+          },
+          {
+            "coin": "GRASS",
+            "side": "SHORT",
+            "size": 20000.0,
+            "notional": 9088.4,
+            "entry_px": 0.45442,
+            "upnl": 2952.17,
+            "margin": 2045.47,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 0.1
+          }
+        ],
+        "trade_stats": {}
+      },
+      {
+        "address": "0x488d2a9b70cc18ef66057a48ab3d59da1c59fe08",
+        "display": "0x488d2a9b70",
+        "account_usd": 213490170.5836,
+        "all_time": {
+          "pnl": 109891024.8636,
+          "roi": 1.0607329236,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 21007522.791738,
+          "roi": 0.1091398265
+        },
+        "week": {
+          "pnl": 9758294.571813,
+          "roi": 0.0478977309
+        },
+        "day": {
+          "pnl": 188794.506459,
+          "roi": 0.0008851068
+        },
+        "positions": [],
+        "trade_stats": {}
+      },
+      {
+        "address": "0x2ea18c23f72a4b6172c55b411823cdc5335923f4",
+        "display": "0x2ea18c23f7",
+        "account_usd": 1.222901,
+        "all_time": {
+          "pnl": 106341324.52,
+          "roi": 6.7335227018,
+          "vlm": 2139884917.17
+        },
+        "month": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "week": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "day": {
+          "pnl": 0.001006,
+          "roi": 1.006e-05
+        },
+        "positions": [],
+        "trade_stats": {}
+      },
+      {
+        "address": "0xbdfa4f4492dd7b7cf211209c4791af8d52bf5c50",
+        "display": "0xbdfa4f4492",
+        "account_usd": 65366735.563118,
+        "all_time": {
+          "pnl": 104847220.33311799,
+          "roi": 3.4118769906,
+          "vlm": 131567441.72999999
+        },
+        "month": {
+          "pnl": 6349312.750701,
+          "roi": 0.0817298628
+        },
+        "week": {
+          "pnl": 2904695.707798,
+          "roi": 0.0465033757
+        },
+        "day": {
+          "pnl": 33419.832688,
+          "roi": 0.0005115282
+        },
+        "positions": [],
+        "trade_stats": {}
+      },
+      {
+        "address": "0x493db0ed7514c975e9abcc110bd40c473b6763e3",
+        "display": "0x493db0ed75",
+        "account_usd": 91176652.331471,
+        "all_time": {
+          "pnl": 103120088.351471,
+          "roi": 395.4052136497,
+          "vlm": 105.31
+        },
+        "month": {
+          "pnl": 9529147.592449,
+          "roi": 0.1167108245
+        },
+        "week": {
+          "pnl": 4278267.085725,
+          "roi": 0.0492329872
+        },
+        "day": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "positions": [],
+        "trade_stats": {}
+      },
+      {
+        "address": "0x4e14fc11f58b64740e66e4b1aa188a4b007c0eab",
+        "display": "0x4e14fc11f5",
+        "account_usd": 69341812.672741,
+        "all_time": {
+          "pnl": 100031633.452741,
+          "roi": 43.754939498,
+          "vlm": 174649300.53
+        },
+        "month": {
+          "pnl": 6726256.848651,
+          "roi": 0.1074214987
+        },
+        "week": {
+          "pnl": 2855653.627326,
+          "roi": 0.0429510994
+        },
+        "day": {
+          "pnl": 135623.591798,
+          "roi": 0.0019597032
+        },
+        "positions": [],
+        "trade_stats": {}
+      },
+      {
+        "address": "0xbde2ddc49a2e6827300faa6afc93d572114a60b1",
+        "display": "0xbde2ddc49a",
+        "account_usd": 1.008189,
+        "all_time": {
+          "pnl": 97508580.878189,
+          "roi": 43.3280616189,
+          "vlm": 25191221.12
+        },
+        "month": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "week": {
+          "pnl": 0.000331,
+          "roi": 3.31e-06
+        },
+        "day": {
+          "pnl": 0.000128,
+          "roi": 1.28e-06
+        },
+        "positions": [],
+        "trade_stats": {}
+      },
+      {
+        "address": "0xa312114b5795dff9b8db50474dd57701aa78ad1e",
+        "display": "NAKED SHORTS ONLY",
+        "account_usd": 522637.13109,
+        "all_time": {
+          "pnl": 93759891.54109,
+          "roi": 3.266099316,
+          "vlm": 1880862752.22
+        },
+        "month": {
+          "pnl": -22275.579591,
+          "roi": -0.0408697953
+        },
+        "week": {
+          "pnl": -4470.445134,
+          "roi": -0.1250260898
+        },
+        "day": {
+          "pnl": -547.076114,
+          "roi": -0.0202132901
+        },
+        "positions": [
+          {
+            "coin": "NEAR",
+            "side": "LONG",
+            "size": 31394.3,
+            "notional": 137961.62,
+            "entry_px": 4.39448,
+            "upnl": -67936.91,
+            "margin": 7002.5,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 1073.1
+          },
+          {
+            "coin": "FARTCOIN",
+            "side": "SHORT",
+            "size": 179313.9,
+            "notional": 39563.82,
+            "entry_px": 0.22064,
+            "upnl": 27580.06,
+            "margin": 2397.07,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 307.7
+          },
+          {
+            "coin": "SUI",
+            "side": "LONG",
+            "size": 15308.1,
+            "notional": 15694.63,
+            "entry_px": 1.02525,
+            "upnl": -6894.01,
+            "margin": 880.06,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 122.1
+          },
+          {
+            "coin": "HYPE",
+            "side": "SHORT",
+            "size": 131.55,
+            "notional": 9198.03,
+            "entry_px": 69.9204,
+            "upnl": 127.79,
+            "margin": 907.02,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 71.5
+          },
+          {
+            "coin": "ASTER",
+            "side": "LONG",
+            "size": 3523.0,
+            "notional": 2456.09,
+            "entry_px": 0.697158,
+            "upnl": -1057.95,
+            "margin": 279.63,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 19.1
+          },
+          {
+            "coin": "UNI",
+            "side": "SHORT",
+            "size": 344.0,
+            "notional": 2001.42,
+            "entry_px": 5.81807,
+            "upnl": 391.02,
+            "margin": 161.04,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 15.6
+          },
+          {
+            "coin": "LIT",
+            "side": "SHORT",
+            "size": 821.0,
+            "notional": 1570.95,
+            "entry_px": 1.913464,
+            "upnl": -602.64,
+            "margin": 434.72,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 12.2
+          },
+          {
+            "coin": "TAO",
+            "side": "LONG",
+            "size": 6.364,
+            "notional": 1487.18,
+            "entry_px": 233.687,
+            "upnl": -300.55,
+            "margin": 237.33,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 11.6
+          },
+          {
+            "coin": "kPEPE",
+            "side": "SHORT",
+            "size": 405046.0,
+            "notional": 1479.63,
+            "entry_px": 0.003653,
+            "upnl": -59.49,
+            "margin": 153.92,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 11.5
+          },
+          {
+            "coin": "PUMP",
+            "side": "LONG",
+            "size": 205834.0,
+            "notional": 1003.85,
+            "entry_px": 0.004877,
+            "upnl": -356.45,
+            "margin": 64.76,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 7.8
+          },
+          {
+            "coin": "AZTEC",
+            "side": "SHORT",
+            "size": 18066.0,
+            "notional": 458.03,
+            "entry_px": 0.025353,
+            "upnl": 308.09,
+            "margin": 49.98,
+            "leverage": 3,
+            "lev_type": "cross",
+            "pct_of_account": 3.6
+          },
+          {
+            "coin": "XMR",
+            "side": "LONG",
+            "size": 0.563,
+            "notional": 334.43,
+            "entry_px": 594.02,
+            "upnl": -114.89,
+            "margin": 43.91,
+            "leverage": 5,
+            "lev_type": "cross",
+            "pct_of_account": 2.6
+          },
+          {
+            "coin": "ZEC",
+            "side": "SHORT",
+            "size": 0.27,
+            "notional": 215.25,
+            "entry_px": 797.2105,
+            "upnl": -2.11,
+            "margin": 21.74,
+            "leverage": 10,
+            "lev_type": "cross",
+            "pct_of_account": 1.7
+          }
+        ],
+        "trade_stats": {}
+      },
+      {
+        "address": "0x2e3d94f0562703b25c83308a05046ddaf9a8dd14",
+        "display": "0x2e3d94f056",
+        "account_usd": 1000000.402008,
+        "all_time": {
+          "pnl": 84717784.572008,
+          "roi": 1.0743903211,
+          "vlm": 3335486671.68
+        },
+        "month": {
+          "pnl": 1906.287111,
+          "roi": 0.0019062898
+        },
+        "week": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "day": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "positions": [],
+        "trade_stats": {}
+      }
+    ],
+    "week_top": [
+      {
+        "address": "0xaacda0c3abb5da3d13cd5c1429b0a7410aa481a6",
+        "display": "0xaacda0c3ab",
+        "account_usd": 516012040.0874,
+        "all_time": {
+          "pnl": 0.0,
+          "roi": 0.0,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 76300005.5738,
+          "roi": 0.1735226684
+        },
+        "week": {
+          "pnl": 201698013.2796,
+          "roi": 0.6417085974
+        },
+        "day": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "positions": []
+      },
+      {
+        "address": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+        "display": "0x393d0b87ed",
+        "account_usd": 576984727.659923,
+        "all_time": {
+          "pnl": 278848766.649923,
+          "roi": 0.1559975641,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 58880511.222218,
+          "roi": 0.1047188226
+        },
+        "week": {
+          "pnl": 27124287.914925,
+          "roi": 0.0485024728
+        },
+        "day": {
+          "pnl": 8154.82404,
+          "roi": 1.41337e-05
+        },
+        "positions": []
+      },
+      {
+        "address": "0xa822a9ceb6d6cb5b565bd10098abcfa9cf18d748",
+        "display": "0xa822a9ceb6",
+        "account_usd": 13775362417.580055,
+        "all_time": {
+          "pnl": -500.0,
+          "roi": -0.0312634237,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 513005850.928772,
+          "roi": 0.0386699409
+        },
+        "week": {
+          "pnl": 136596424.711194,
+          "roi": 0.0100142993
+        },
+        "day": {
+          "pnl": 27016981.854819,
+          "roi": 0.0019649108
+        },
+        "positions": []
+      },
+      {
+        "address": "0x24de6b77e8bc31c40aa452926daa6bbab7a71b0f",
+        "display": "0x24de6b77e8",
+        "account_usd": 890898557.575021,
+        "all_time": {
+          "pnl": -500.0,
+          "roi": -0.1,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "week": {
+          "pnl": 56308721.777976,
+          "roi": 0.0674687366
+        },
+        "day": {
+          "pnl": 16175468.155928,
+          "roi": 0.0184921015
+        },
+        "positions": []
+      },
+      {
+        "address": "0x05cafe987297448f21a3c7ae0ae815fddecac655",
+        "display": "0x05cafe9872",
+        "account_usd": 165073694.406676,
+        "all_time": {
+          "pnl": 74582373.146676,
+          "roi": 0.8241936587,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 16771919.826198,
+          "roi": 0.1130931836
+        },
+        "week": {
+          "pnl": 7884454.781537,
+          "roi": 0.0501589982
+        },
+        "day": {
+          "pnl": 445645.855114,
+          "roi": 0.0027069862
+        },
+        "positions": []
+      },
+      {
+        "address": "0x4eb8d907136189a34c9b087950211b6a566f7819",
+        "display": "0x4eb8d90713",
+        "account_usd": 170392597.423315,
+        "all_time": {
+          "pnl": 78074024.673315,
+          "roi": 0.8457022498,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 17320925.222102,
+          "roi": 0.1131556543
+        },
+        "week": {
+          "pnl": 8140611.439046,
+          "roi": 0.0501726459
+        },
+        "day": {
+          "pnl": 460327.418755,
+          "roi": 0.0027088876
+        },
+        "positions": []
+      },
+      {
+        "address": "0x488d2a9b70cc18ef66057a48ab3d59da1c59fe08",
+        "display": "0x488d2a9b70",
+        "account_usd": 213490170.5836,
+        "all_time": {
+          "pnl": 109891024.8636,
+          "roi": 1.0607329236,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 21007522.791738,
+          "roi": 0.1091398265
+        },
+        "week": {
+          "pnl": 9758294.571813,
+          "roi": 0.0478977309
+        },
+        "day": {
+          "pnl": 188794.506459,
+          "roi": 0.0008851068
+        },
+        "positions": []
+      },
+      {
+        "address": "0x875783b13e6157e8fb70985c9602afa18e7a31d1",
+        "display": "0x875783b13e",
+        "account_usd": 216945126.802909,
+        "all_time": {
+          "pnl": 0.0,
+          "roi": 0.0,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 21279132.730449,
+          "roi": 0.1087523299
+        },
+        "week": {
+          "pnl": 8723154.434764,
+          "roi": 0.0418935347
+        },
+        "day": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "positions": []
+      },
+      {
+        "address": "0x85530f0ff6496c72a619f37a60f3c1a59077737f",
+        "display": "0x85530f0ff6",
+        "account_usd": 132134910.583748,
+        "all_time": {
+          "pnl": 59362149.933748,
+          "roi": 0.8157193626,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 13172712.442468,
+          "roi": 0.1107302374
+        },
+        "week": {
+          "pnl": 5978786.291682,
+          "roi": 0.0473919623
+        },
+        "day": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "positions": []
+      },
+      {
+        "address": "0x1ab185be5ff61f7b678d6a871d439307cd0752e3",
+        "display": "0x1ab185be5f",
+        "account_usd": 123989736.456095,
+        "all_time": {
+          "pnl": 9623757.976095,
+          "roi": 0.0841487836,
+          "vlm": 0.0
+        },
+        "month": {
+          "pnl": 12040003.790964,
+          "roi": 0.1075483032
+        },
+        "week": {
+          "pnl": 5665548.523449,
+          "roi": 0.0478815754
+        },
+        "day": {
+          "pnl": 0.0,
+          "roi": 0.0
+        },
+        "positions": []
+      }
+    ],
+    "consensus_alltime": {
+      "kPEPE": {
+        "direction": "SHORT",
+        "aligned_count": 5,
+        "opposed_count": 0,
+        "total_traders": 5,
+        "agreement_pct": 100.0,
+        "total_notional": 1304115.0,
+        "avg_entry": 0.0039,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "x.com/SilkBtc",
+          "0x45d26f2819",
+          "NAKED SHORTS ONLY"
+        ],
+        "conviction": "HIGH"
+      },
+      "BTC": {
+        "direction": "SHORT",
+        "aligned_count": 4,
+        "opposed_count": 0,
+        "total_traders": 4,
+        "agreement_pct": 100.0,
+        "total_notional": 125845568.0,
+        "avg_entry": 54458.978,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "x.com/SilkBtc",
+          "0x45d26f2819"
+        ],
+        "conviction": "HIGH"
+      },
+      "SOL": {
+        "direction": "SHORT",
+        "aligned_count": 4,
+        "opposed_count": 0,
+        "total_traders": 4,
+        "agreement_pct": 100.0,
+        "total_notional": 29764508.0,
+        "avg_entry": 63.0458,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "x.com/SilkBtc",
+          "0x45d26f2819"
+        ],
+        "conviction": "HIGH"
+      },
+      "PUMP": {
+        "direction": "SHORT",
+        "aligned_count": 4,
+        "opposed_count": 1,
+        "total_traders": 5,
+        "agreement_pct": 80.0,
+        "total_notional": 11728213.0,
+        "avg_entry": 0.0039,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "x.com/SilkBtc",
+          "0x45d26f2819"
+        ],
+        "conviction": "HIGH"
+      },
+      "ZEC": {
+        "direction": "SHORT",
+        "aligned_count": 4,
+        "opposed_count": 1,
+        "total_traders": 5,
+        "agreement_pct": 80.0,
+        "total_notional": 7713305.0,
+        "avg_entry": 823.345,
+        "traders": [
+          "0xecb63caa47",
+          "x.com/SilkBtc",
+          "0x45d26f2819",
+          "NAKED SHORTS ONLY"
+        ],
+        "conviction": "HIGH"
+      },
+      "UNI": {
+        "direction": "SHORT",
+        "aligned_count": 4,
+        "opposed_count": 0,
+        "total_traders": 4,
+        "agreement_pct": 100.0,
+        "total_notional": 1910508.0,
+        "avg_entry": 6.3612,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "0x45d26f2819",
+          "NAKED SHORTS ONLY"
+        ],
+        "conviction": "HIGH"
+      },
+      "FARTCOIN": {
+        "direction": "SHORT",
+        "aligned_count": 4,
+        "opposed_count": 0,
+        "total_traders": 4,
+        "agreement_pct": 100.0,
+        "total_notional": 4760280.0,
+        "avg_entry": 0.6271,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "0x45d26f2819",
+          "NAKED SHORTS ONLY"
+        ],
+        "conviction": "HIGH"
+      },
+      "DOGE": {
+        "direction": "SHORT",
+        "aligned_count": 3,
+        "opposed_count": 0,
+        "total_traders": 3,
+        "agreement_pct": 100.0,
+        "total_notional": 5249218.0,
+        "avg_entry": 0.0728,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "0x45d26f2819"
+        ],
+        "conviction": "HIGH"
+      },
+      "ENA": {
+        "direction": "SHORT",
+        "aligned_count": 3,
+        "opposed_count": 0,
+        "total_traders": 3,
+        "agreement_pct": 100.0,
+        "total_notional": 5468277.0,
+        "avg_entry": 0.3879,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "0x45d26f2819"
+        ],
+        "conviction": "HIGH"
+      },
+      "HYPE": {
+        "direction": "SHORT",
+        "aligned_count": 3,
+        "opposed_count": 2,
+        "total_traders": 5,
+        "agreement_pct": 60.0,
+        "total_notional": 13941198.0,
+        "avg_entry": 33.0744,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819",
+          "NAKED SHORTS ONLY"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "XPL": {
+        "direction": "SHORT",
+        "aligned_count": 3,
+        "opposed_count": 0,
+        "total_traders": 3,
+        "agreement_pct": 100.0,
+        "total_notional": 1457999.0,
+        "avg_entry": 0.0539,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "0x45d26f2819"
+        ],
+        "conviction": "HIGH"
+      },
+      "ASTER": {
+        "direction": "SHORT",
+        "aligned_count": 3,
+        "opposed_count": 1,
+        "total_traders": 4,
+        "agreement_pct": 75.0,
+        "total_notional": 1245118.0,
+        "avg_entry": 0.6231,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "ONDO": {
+        "direction": "SHORT",
+        "aligned_count": 3,
+        "opposed_count": 0,
+        "total_traders": 3,
+        "agreement_pct": 100.0,
+        "total_notional": 1161938.0,
+        "avg_entry": 0.4037,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "0x45d26f2819"
+        ],
+        "conviction": "HIGH"
+      },
+      "BNB": {
+        "direction": "SHORT",
+        "aligned_count": 3,
+        "opposed_count": 0,
+        "total_traders": 3,
+        "agreement_pct": 100.0,
+        "total_notional": 611070.0,
+        "avg_entry": 670.516,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize",
+          "0x45d26f2819"
+        ],
+        "conviction": "HIGH"
+      },
+      "ZRO": {
+        "direction": "SHORT",
+        "aligned_count": 3,
+        "opposed_count": 1,
+        "total_traders": 4,
+        "agreement_pct": 75.0,
+        "total_notional": 852099.0,
+        "avg_entry": 1.2903,
+        "traders": [
+          "BobbyBigSize",
+          "x.com/SilkBtc",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "XMR": {
+        "direction": "LONG",
+        "aligned_count": 3,
+        "opposed_count": 0,
+        "total_traders": 3,
+        "agreement_pct": 100.0,
+        "total_notional": 2804085.0,
+        "avg_entry": 354.995,
+        "traders": [
+          "BobbyBigSize",
+          "x.com/SilkBtc",
+          "NAKED SHORTS ONLY"
+        ],
+        "conviction": "HIGH"
+      },
+      "ETH": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 1,
+        "total_traders": 3,
+        "agreement_pct": 66.7,
+        "total_notional": 40529187.0,
+        "avg_entry": 2306.3282,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "TAO": {
+        "direction": "LONG",
+        "aligned_count": 2,
+        "opposed_count": 2,
+        "total_traders": 4,
+        "agreement_pct": 50.0,
+        "total_notional": 2166.0,
+        "avg_entry": 257.6573,
+        "traders": [
+          "BobbyBigSize",
+          "NAKED SHORTS ONLY"
+        ],
+        "conviction": "LOW"
+      },
+      "LTC": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 1125780.0,
+        "avg_entry": 42.3588,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "VVV": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 1,
+        "total_traders": 3,
+        "agreement_pct": 66.7,
+        "total_notional": 1181880.0,
+        "avg_entry": 29.4063,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "LIT": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 1,
+        "total_traders": 3,
+        "agreement_pct": 66.7,
+        "total_notional": 864803.0,
+        "avg_entry": 2.4955,
+        "traders": [
+          "0xecb63caa47",
+          "NAKED SHORTS ONLY"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "CASHCAT": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 1300017.0,
+        "avg_entry": 0.0827,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "VIRTUAL": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 769766.0,
+        "avg_entry": 0.8824,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "XRP": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 1,
+        "total_traders": 3,
+        "agreement_pct": 66.7,
+        "total_notional": 4076342.0,
+        "avg_entry": 1.398,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "CRV": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 626845.0,
+        "avg_entry": 0.3666,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "kBONK": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 417210.0,
+        "avg_entry": 0.0052,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "SUI": {
+        "direction": "LONG",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 361532.0,
+        "avg_entry": 0.5927,
+        "traders": [
+          "0xecb63caa47",
+          "NAKED SHORTS ONLY"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "SPX": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 528282.0,
+        "avg_entry": 0.8798,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "ADA": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 307593.0,
+        "avg_entry": 0.1482,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "PENGU": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 1,
+        "total_traders": 3,
+        "agreement_pct": 66.7,
+        "total_notional": 435058.0,
+        "avg_entry": 0.0151,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "AVAX": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 1,
+        "total_traders": 3,
+        "agreement_pct": 66.7,
+        "total_notional": 691771.0,
+        "avg_entry": 36.6245,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "NEAR": {
+        "direction": "LONG",
+        "aligned_count": 2,
+        "opposed_count": 2,
+        "total_traders": 4,
+        "agreement_pct": 50.0,
+        "total_notional": 300365.0,
+        "avg_entry": 3.2593,
+        "traders": [
+          "BobbyBigSize",
+          "NAKED SHORTS ONLY"
+        ],
+        "conviction": "LOW"
+      },
+      "AAVE": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 2034909.0,
+        "avg_entry": 116.3534,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "WIF": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 148063.0,
+        "avg_entry": 0.1291,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "SEI": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 201651.0,
+        "avg_entry": 0.2598,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "GRAM": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 158871.0,
+        "avg_entry": 0.8979,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "MON": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 1,
+        "total_traders": 3,
+        "agreement_pct": 66.7,
+        "total_notional": 1210680.0,
+        "avg_entry": 0.0295,
+        "traders": [
+          "BobbyBigSize",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "POPCAT": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 93616.0,
+        "avg_entry": 0.0267,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "kFLOKI": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 174411.0,
+        "avg_entry": 0.1619,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "GRASS": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 28193.0,
+        "avg_entry": 0.3593,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "ATOM": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 262955.0,
+        "avg_entry": 9.7286,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "kSHIB": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 284283.0,
+        "avg_entry": 0.0149,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "INJ": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 88074.0,
+        "avg_entry": 6.1894,
+        "traders": [
+          "0xecb63caa47",
+          "BobbyBigSize"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "STX": {
+        "direction": "SHORT",
+        "aligned_count": 2,
+        "opposed_count": 0,
+        "total_traders": 2,
+        "agreement_pct": 100.0,
+        "total_notional": 204449.0,
+        "avg_entry": 2.0282,
+        "traders": [
+          "0xecb63caa47",
+          "0x45d26f2819"
+        ],
+        "conviction": "MEDIUM"
+      },
+      "TRX": {
+        "direction": "LONG",
+        "aligned_count": 1,
+        "opposed_count": 1,
+        "total_traders": 2,
+        "agreement_pct": 50.0,
+        "total_notional": 858608.0,
+        "avg_entry": 0.2807,
+        "traders": [
+          "0xecb63caa47"
+        ],
+        "conviction": "LOW"
+      },
+      "WLD": {
+        "direction": "LONG",
+        "aligned_count": 1,
+        "opposed_count": 1,
+        "total_traders": 2,
+        "agreement_pct": 50.0,
+        "total_notional": 272693.0,
+        "avg_entry": 0.2439,
+        "traders": [
+          "0xecb63caa47"
+        ],
+        "conviction": "LOW"
+      },
+      "PONS": {
+        "direction": "LONG",
+        "aligned_count": 1,
+        "opposed_count": 1,
+        "total_traders": 2,
+        "agreement_pct": 50.0,
+        "total_notional": 8528.0,
+        "avg_entry": 0.5874,
+        "traders": [
+          "BobbyBigSize"
+        ],
+        "conviction": "LOW"
+      },
+      "LINK": {
+        "direction": "LONG",
+        "aligned_count": 1,
+        "opposed_count": 1,
+        "total_traders": 2,
+        "agreement_pct": 50.0,
+        "total_notional": 83458.0,
+        "avg_entry": 7.8361,
+        "traders": [
+          "0xecb63caa47"
+        ],
+        "conviction": "LOW"
+      },
+      "ARB": {
+        "direction": "LONG",
+        "aligned_count": 1,
+        "opposed_count": 1,
+        "total_traders": 2,
+        "agreement_pct": 50.0,
+        "total_notional": 36560.0,
+        "avg_entry": 0.1054,
+        "traders": [
+          "0xecb63caa47"
+        ],
+        "conviction": "LOW"
+      },
+      "2Z": {
+        "direction": "LONG",
+        "aligned_count": 1,
+        "opposed_count": 1,
+        "total_traders": 2,
+        "agreement_pct": 50.0,
+        "total_notional": 27486.0,
+        "avg_entry": 0.0137,
+        "traders": [
+          "0xecb63caa47"
+        ],
+        "conviction": "LOW"
+      },
+      "MOODENG": {
+        "direction": "LONG",
+        "aligned_count": 1,
+        "opposed_count": 1,
+        "total_traders": 2,
+        "agreement_pct": 50.0,
+        "total_notional": 23.0,
+        "avg_entry": 0.0946,
+        "traders": [
+          "0xecb63caa47"
+        ],
+        "conviction": "LOW"
+      },
+      "GOAT": {
+        "direction": "LONG",
+        "aligned_count": 1,
+        "opposed_count": 1,
+        "total_traders": 2,
+        "agreement_pct": 50.0,
+        "total_notional": 11.0,
+        "avg_entry": 0.0464,
+        "traders": [
+          "0xecb63caa47"
+        ],
+        "conviction": "LOW"
+      },
+      "ETHFI": {
+        "direction": "LONG",
+        "aligned_count": 1,
+        "opposed_count": 1,
+        "total_traders": 2,
+        "agreement_pct": 50.0,
+        "total_notional": 10.0,
+        "avg_entry": 1.1562,
+        "traders": [
+          "0xecb63caa47"
+        ],
+        "conviction": "LOW"
+      },
+      "CHIP": {
+        "direction": "LONG",
+        "aligned_count": 1,
+        "opposed_count": 1,
+        "total_traders": 2,
+        "agreement_pct": 50.0,
+        "total_notional": 4.0,
+        "avg_entry": 0.0307,
+        "traders": [
+          "0xecb63caa47"
+        ],
+        "conviction": "LOW"
+      }
+    },
+    "consensus_week": {},
+    "summary": {
+      "avg_win_rate_top10": 81.5,
+      "total_consensus_coins": 54,
+      "high_conviction_plays": {
+        "kPEPE": {
+          "direction": "SHORT",
+          "aligned_count": 5,
+          "opposed_count": 0,
+          "total_traders": 5,
+          "agreement_pct": 100.0,
+          "total_notional": 1304115.0,
+          "avg_entry": 0.0039,
+          "traders": [
+            "0xecb63caa47",
+            "BobbyBigSize",
+            "x.com/SilkBtc",
+            "0x45d26f2819",
+            "NAKED SHORTS ONLY"
+          ],
+          "conviction": "HIGH"
+        },
+        "BTC": {
+          "direction": "SHORT",
+          "aligned_count": 4,
+          "opposed_count": 0,
+          "total_traders": 4,
+          "agreement_pct": 100.0,
+          "total_notional": 125845568.0,
+          "avg_entry": 54458.978,
+          "traders": [
+            "0xecb63caa47",
+            "BobbyBigSize",
+            "x.com/SilkBtc",
+            "0x45d26f2819"
+          ],
+          "conviction": "HIGH"
+        },
+        "SOL": {
+          "direction": "SHORT",
+          "aligned_count": 4,
+          "opposed_count": 0,
+          "total_traders": 4,
+          "agreement_pct": 100.0,
+          "total_notional": 29764508.0,
+          "avg_entry": 63.0458,
+          "traders": [
+            "0xecb63caa47",
+            "BobbyBigSize",
+            "x.com/SilkBtc",
+            "0x45d26f2819"
+          ],
+          "conviction": "HIGH"
+        },
+        "PUMP": {
+          "direction": "SHORT",
+          "aligned_count": 4,
+          "opposed_count": 1,
+          "total_traders": 5,
+          "agreement_pct": 80.0,
+          "total_notional": 11728213.0,
+          "avg_entry": 0.0039,
+          "traders": [
+            "0xecb63caa47",
+            "BobbyBigSize",
+            "x.com/SilkBtc",
+            "0x45d26f2819"
+          ],
+          "conviction": "HIGH"
+        },
+        "ZEC": {
+          "direction": "SHORT",
+          "aligned_count": 4,
+          "opposed_count": 1,
+          "total_traders": 5,
+          "agreement_pct": 80.0,
+          "total_notional": 7713305.0,
+          "avg_entry": 823.345,
+          "traders": [
+            "0xecb63caa47",
+            "x.com/SilkBtc",
+            "0x45d26f2819",
+            "NAKED SHORTS ONLY"
+          ],
+          "conviction": "HIGH"
+        },
+        "UNI": {
+          "direction": "SHORT",
+          "aligned_count": 4,
+          "opposed_count": 0,
+          "total_traders": 4,
+          "agreement_pct": 100.0,
+          "total_notional": 1910508.0,
+          "avg_entry": 6.3612,
+          "traders": [
+            "0xecb63caa47",
+            "BobbyBigSize",
+            "0x45d26f2819",
+            "NAKED SHORTS ONLY"
+          ],
+          "conviction": "HIGH"
+        },
+        "FARTCOIN": {
+          "direction": "SHORT",
+          "aligned_count": 4,
+          "opposed_count": 0,
+          "total_traders": 4,
+          "agreement_pct": 100.0,
+          "total_notional": 4760280.0,
+          "avg_entry": 0.6271,
+          "traders": [
+            "0xecb63caa47",
+            "BobbyBigSize",
+            "0x45d26f2819",
+            "NAKED SHORTS ONLY"
+          ],
+          "conviction": "HIGH"
+        },
+        "DOGE": {
+          "direction": "SHORT",
+          "aligned_count": 3,
+          "opposed_count": 0,
+          "total_traders": 3,
+          "agreement_pct": 100.0,
+          "total_notional": 5249218.0,
+          "avg_entry": 0.0728,
+          "traders": [
+            "0xecb63caa47",
+            "BobbyBigSize",
+            "0x45d26f2819"
+          ],
+          "conviction": "HIGH"
+        },
+        "ENA": {
+          "direction": "SHORT",
+          "aligned_count": 3,
+          "opposed_count": 0,
+          "total_traders": 3,
+          "agreement_pct": 100.0,
+          "total_notional": 5468277.0,
+          "avg_entry": 0.3879,
+          "traders": [
+            "0xecb63caa47",
+            "BobbyBigSize",
+            "0x45d26f2819"
+          ],
+          "conviction": "HIGH"
+        },
+        "XPL": {
+          "direction": "SHORT",
+          "aligned_count": 3,
+          "opposed_count": 0,
+          "total_traders": 3,
+          "agreement_pct": 100.0,
+          "total_notional": 1457999.0,
+          "avg_entry": 0.0539,
+          "traders": [
+            "0xecb63caa47",
+            "BobbyBigSize",
+            "0x45d26f2819"
+          ],
+          "conviction": "HIGH"
+        },
+        "ONDO": {
+          "direction": "SHORT",
+          "aligned_count": 3,
+          "opposed_count": 0,
+          "total_traders": 3,
+          "agreement_pct": 100.0,
+          "total_notional": 1161938.0,
+          "avg_entry": 0.4037,
+          "traders": [
+            "0xecb63caa47",
+            "BobbyBigSize",
+            "0x45d26f2819"
+          ],
+          "conviction": "HIGH"
+        },
+        "BNB": {
+          "direction": "SHORT",
+          "aligned_count": 3,
+          "opposed_count": 0,
+          "total_traders": 3,
+          "agreement_pct": 100.0,
+          "total_notional": 611070.0,
+          "avg_entry": 670.516,
+          "traders": [
+            "0xecb63caa47",
+            "BobbyBigSize",
+            "0x45d26f2819"
+          ],
+          "conviction": "HIGH"
+        },
+        "XMR": {
+          "direction": "LONG",
+          "aligned_count": 3,
+          "opposed_count": 0,
+          "total_traders": 3,
+          "agreement_pct": 100.0,
+          "total_notional": 2804085.0,
+          "avg_entry": 354.995,
+          "traders": [
+            "BobbyBigSize",
+            "x.com/SilkBtc",
+            "NAKED SHORTS ONLY"
+          ],
+          "conviction": "HIGH"
+        }
+      }
+    }
+  },
+  "strategies": [
+    {
+      "coin": "BIGTIME",
+      "direction": "LONG",
+      "score": 70,
+      "conviction": "HIGH",
+      "reasons": [
+        "funding -380% APR \u2014 shorts squeezed",
+        "funding -380% APR \u2014 short bias extreme",
+        "volume 2.8x OI \u2014 major breakout activity",
+        "+29.1% momentum",
+        "extreme fear \u2014 contrarian long"
+      ],
+      "signals": [
+        "FUNDING_EXTREME",
+        "MEAN_REVERSION"
+      ],
+      "funding_apr": -379.78,
+      "mark_px": 0.005187,
+      "oi_usd_m": 1.2,
+      "source": "FUNDING_MEAN_REVERSION",
+      "note": "Funding -380% APR unsustainable \u2014 expect reversion within 1-3 days",
+      "risk_params": {
+        "entry_zone": [
+          0.0051,
+          0.0052
+        ],
+        "stop": 0.0048,
+        "target1": 0.0059,
+        "target2": 0.0064,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "DYM",
+      "direction": "LONG",
+      "score": 70,
+      "conviction": "HIGH",
+      "reasons": [
+        "funding -111% APR \u2014 shorts squeezed",
+        "funding -111% APR \u2014 short bias extreme",
+        "volume 3.3x OI \u2014 major breakout activity",
+        "+16.7% momentum",
+        "extreme fear \u2014 contrarian long"
+      ],
+      "signals": [
+        "FUNDING_EXTREME",
+        "MEAN_REVERSION"
+      ],
+      "funding_apr": -111.26,
+      "mark_px": 0.00923,
+      "oi_usd_m": 0.36,
+      "source": "FUNDING_MEAN_REVERSION",
+      "note": "Funding -111% APR unsustainable \u2014 expect reversion within 1-3 days",
+      "risk_params": {
+        "entry_zone": [
+          0.0091,
+          0.0093
+        ],
+        "stop": 0.0085,
+        "target1": 0.0105,
+        "target2": 0.0113,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "INIT",
+      "direction": "LONG",
+      "score": 60,
+      "conviction": "HIGH",
+      "reasons": [
+        "funding -548% APR \u2014 shorts squeezed",
+        "funding -548% APR \u2014 short bias extreme",
+        "volume 4.1x OI \u2014 major breakout activity",
+        "extreme fear \u2014 contrarian long"
+      ],
+      "signals": [
+        "FUNDING_EXTREME",
+        "MEAN_REVERSION"
+      ],
+      "funding_apr": -547.5,
+      "mark_px": 0.2402,
+      "oi_usd_m": 1.42,
+      "source": "FUNDING_MEAN_REVERSION",
+      "note": "Funding -548% APR unsustainable \u2014 expect reversion within 1-3 days",
+      "risk_params": {
+        "entry_zone": [
+          0.2366,
+          0.2426
+        ],
+        "stop": 0.2222,
+        "target1": 0.2726,
+        "target2": 0.2942,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "kPEPE",
+      "direction": "SHORT",
+      "score": 55,
+      "conviction": "HIGH",
+      "reasons": [
+        "5 top whales aligned SHORT",
+        "100% unanimous whale consensus"
+      ],
+      "signals": [
+        "WHALE_CONSENSUS"
+      ],
+      "funding_apr": -6.9,
+      "whale_agreement": "5/5 (100%)",
+      "whale_avg_entry": 0.0039,
+      "whale_names": [
+        "0xecb63caa47",
+        "BobbyBigSize",
+        "x.com/SilkBtc",
+        "0x45d26f2819"
+      ],
+      "mark_px": 0.0038,
+      "oi_usd_m": 14.92,
+      "source": "WHALE_CONSENSUS",
+      "risk_params": {
+        "entry_zone": [
+          0.0038,
+          0.0038
+        ],
+        "stop": 0.004,
+        "target1": 0.0035,
+        "target2": 0.0033,
+        "stop_pct": 4.5,
+        "target1_pct": 8.1,
+        "target2_pct": 13.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "XMR",
+      "direction": "LONG",
+      "score": 50,
+      "conviction": "HIGH",
+      "reasons": [
+        "3 top whales aligned LONG",
+        "extreme fear \u2014 contrarian long"
+      ],
+      "signals": [
+        "WHALE_CONSENSUS"
+      ],
+      "funding_apr": 0,
+      "whale_agreement": "3/3 (100%)",
+      "whale_avg_entry": 354.995,
+      "whale_names": [
+        "BobbyBigSize",
+        "x.com/SilkBtc",
+        "NAKED SHORTS ONLY"
+      ],
+      "mark_px": 354.995,
+      "oi_usd_m": 0,
+      "source": "WHALE_CONSENSUS",
+      "risk_params": {
+        "entry_zone": [
+          349.6701,
+          358.545
+        ],
+        "stop": 328.3704,
+        "target1": 402.9193,
+        "target2": 434.8689,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "BTC",
+      "direction": "SHORT",
+      "score": 45,
+      "conviction": "HIGH",
+      "reasons": [
+        "4 top whales aligned SHORT"
+      ],
+      "signals": [
+        "WHALE_CONSENSUS"
+      ],
+      "funding_apr": 0,
+      "whale_agreement": "4/4 (100%)",
+      "whale_avg_entry": 54458.978,
+      "whale_names": [
+        "0xecb63caa47",
+        "BobbyBigSize",
+        "x.com/SilkBtc",
+        "0x45d26f2819"
+      ],
+      "mark_px": 54458.978,
+      "oi_usd_m": 0,
+      "source": "WHALE_CONSENSUS",
+      "risk_params": {
+        "entry_zone": [
+          53914.3882,
+          55275.8627
+        ],
+        "stop": 58543.4014,
+        "target1": 47107.016,
+        "target2": 42205.7079,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "SOL",
+      "direction": "SHORT",
+      "score": 45,
+      "conviction": "HIGH",
+      "reasons": [
+        "4 top whales aligned SHORT"
+      ],
+      "signals": [
+        "WHALE_CONSENSUS"
+      ],
+      "funding_apr": 0,
+      "whale_agreement": "4/4 (100%)",
+      "whale_avg_entry": 63.0458,
+      "whale_names": [
+        "0xecb63caa47",
+        "BobbyBigSize",
+        "x.com/SilkBtc",
+        "0x45d26f2819"
+      ],
+      "mark_px": 63.0458,
+      "oi_usd_m": 0,
+      "source": "WHALE_CONSENSUS",
+      "risk_params": {
+        "entry_zone": [
+          62.4153,
+          63.9915
+        ],
+        "stop": 67.7742,
+        "target1": 54.5346,
+        "target2": 48.8605,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "PUMP",
+      "direction": "SHORT",
+      "score": 45,
+      "conviction": "HIGH",
+      "reasons": [
+        "4 top whales aligned SHORT"
+      ],
+      "signals": [
+        "WHALE_CONSENSUS"
+      ],
+      "funding_apr": 0,
+      "whale_agreement": "4/5 (80%)",
+      "whale_avg_entry": 0.0039,
+      "whale_names": [
+        "0xecb63caa47",
+        "BobbyBigSize",
+        "x.com/SilkBtc",
+        "0x45d26f2819"
+      ],
+      "mark_px": 0.0039,
+      "oi_usd_m": 0,
+      "source": "WHALE_CONSENSUS",
+      "risk_params": {
+        "entry_zone": [
+          0.0039,
+          0.004
+        ],
+        "stop": 0.0042,
+        "target1": 0.0034,
+        "target2": 0.003,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "ZEC",
+      "direction": "SHORT",
+      "score": 45,
+      "conviction": "HIGH",
+      "reasons": [
+        "4 top whales aligned SHORT"
+      ],
+      "signals": [
+        "WHALE_CONSENSUS"
+      ],
+      "funding_apr": 0,
+      "whale_agreement": "4/5 (80%)",
+      "whale_avg_entry": 823.345,
+      "whale_names": [
+        "0xecb63caa47",
+        "x.com/SilkBtc",
+        "0x45d26f2819",
+        "NAKED SHORTS ONLY"
+      ],
+      "mark_px": 823.345,
+      "oi_usd_m": 0,
+      "source": "WHALE_CONSENSUS",
+      "risk_params": {
+        "entry_zone": [
+          815.1115,
+          835.6952
+        ],
+        "stop": 885.0959,
+        "target1": 712.1934,
+        "target2": 638.0924,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "UNI",
+      "direction": "SHORT",
+      "score": 45,
+      "conviction": "HIGH",
+      "reasons": [
+        "4 top whales aligned SHORT"
+      ],
+      "signals": [
+        "WHALE_CONSENSUS"
+      ],
+      "funding_apr": 0,
+      "whale_agreement": "4/4 (100%)",
+      "whale_avg_entry": 6.3612,
+      "whale_names": [
+        "0xecb63caa47",
+        "BobbyBigSize",
+        "0x45d26f2819",
+        "NAKED SHORTS ONLY"
+      ],
+      "mark_px": 6.3612,
+      "oi_usd_m": 0,
+      "source": "WHALE_CONSENSUS",
+      "risk_params": {
+        "entry_zone": [
+          6.2976,
+          6.4566
+        ],
+        "stop": 6.8383,
+        "target1": 5.5024,
+        "target2": 4.9299,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "FARTCOIN",
+      "direction": "SHORT",
+      "score": 45,
+      "conviction": "HIGH",
+      "reasons": [
+        "4 top whales aligned SHORT"
+      ],
+      "signals": [
+        "WHALE_CONSENSUS"
+      ],
+      "funding_apr": 0,
+      "whale_agreement": "4/4 (100%)",
+      "whale_avg_entry": 0.6271,
+      "whale_names": [
+        "0xecb63caa47",
+        "BobbyBigSize",
+        "0x45d26f2819",
+        "NAKED SHORTS ONLY"
+      ],
+      "mark_px": 0.6271,
+      "oi_usd_m": 0,
+      "source": "WHALE_CONSENSUS",
+      "risk_params": {
+        "entry_zone": [
+          0.6208,
+          0.6365
+        ],
+        "stop": 0.6741,
+        "target1": 0.5424,
+        "target2": 0.486,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "DOGE",
+      "direction": "SHORT",
+      "score": 45,
+      "conviction": "HIGH",
+      "reasons": [
+        "3 top whales aligned SHORT"
+      ],
+      "signals": [
+        "WHALE_CONSENSUS"
+      ],
+      "funding_apr": 0,
+      "whale_agreement": "3/3 (100%)",
+      "whale_avg_entry": 0.0728,
+      "whale_names": [
+        "0xecb63caa47",
+        "BobbyBigSize",
+        "0x45d26f2819"
+      ],
+      "mark_px": 0.0728,
+      "oi_usd_m": 0,
+      "source": "WHALE_CONSENSUS",
+      "risk_params": {
+        "entry_zone": [
+          0.0721,
+          0.0739
+        ],
+        "stop": 0.0783,
+        "target1": 0.063,
+        "target2": 0.0564,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    }
+  ],
+  "top_strategies": [
+    {
+      "coin": "BIGTIME",
+      "direction": "LONG",
+      "score": 70,
+      "conviction": "HIGH",
+      "reasons": [
+        "funding -380% APR \u2014 shorts squeezed",
+        "funding -380% APR \u2014 short bias extreme",
+        "volume 2.8x OI \u2014 major breakout activity",
+        "+29.1% momentum",
+        "extreme fear \u2014 contrarian long"
+      ],
+      "signals": [
+        "FUNDING_EXTREME",
+        "MEAN_REVERSION"
+      ],
+      "funding_apr": -379.78,
+      "mark_px": 0.005187,
+      "oi_usd_m": 1.2,
+      "source": "FUNDING_MEAN_REVERSION",
+      "note": "Funding -380% APR unsustainable \u2014 expect reversion within 1-3 days",
+      "risk_params": {
+        "entry_zone": [
+          0.0051,
+          0.0052
+        ],
+        "stop": 0.0048,
+        "target1": 0.0059,
+        "target2": 0.0064,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "DYM",
+      "direction": "LONG",
+      "score": 70,
+      "conviction": "HIGH",
+      "reasons": [
+        "funding -111% APR \u2014 shorts squeezed",
+        "funding -111% APR \u2014 short bias extreme",
+        "volume 3.3x OI \u2014 major breakout activity",
+        "+16.7% momentum",
+        "extreme fear \u2014 contrarian long"
+      ],
+      "signals": [
+        "FUNDING_EXTREME",
+        "MEAN_REVERSION"
+      ],
+      "funding_apr": -111.26,
+      "mark_px": 0.00923,
+      "oi_usd_m": 0.36,
+      "source": "FUNDING_MEAN_REVERSION",
+      "note": "Funding -111% APR unsustainable \u2014 expect reversion within 1-3 days",
+      "risk_params": {
+        "entry_zone": [
+          0.0091,
+          0.0093
+        ],
+        "stop": 0.0085,
+        "target1": 0.0105,
+        "target2": 0.0113,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "INIT",
+      "direction": "LONG",
+      "score": 60,
+      "conviction": "HIGH",
+      "reasons": [
+        "funding -548% APR \u2014 shorts squeezed",
+        "funding -548% APR \u2014 short bias extreme",
+        "volume 4.1x OI \u2014 major breakout activity",
+        "extreme fear \u2014 contrarian long"
+      ],
+      "signals": [
+        "FUNDING_EXTREME",
+        "MEAN_REVERSION"
+      ],
+      "funding_apr": -547.5,
+      "mark_px": 0.2402,
+      "oi_usd_m": 1.42,
+      "source": "FUNDING_MEAN_REVERSION",
+      "note": "Funding -548% APR unsustainable \u2014 expect reversion within 1-3 days",
+      "risk_params": {
+        "entry_zone": [
+          0.2366,
+          0.2426
+        ],
+        "stop": 0.2222,
+        "target1": 0.2726,
+        "target2": 0.2942,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "kPEPE",
+      "direction": "SHORT",
+      "score": 55,
+      "conviction": "HIGH",
+      "reasons": [
+        "5 top whales aligned SHORT",
+        "100% unanimous whale consensus"
+      ],
+      "signals": [
+        "WHALE_CONSENSUS"
+      ],
+      "funding_apr": -6.9,
+      "whale_agreement": "5/5 (100%)",
+      "whale_avg_entry": 0.0039,
+      "whale_names": [
+        "0xecb63caa47",
+        "BobbyBigSize",
+        "x.com/SilkBtc",
+        "0x45d26f2819"
+      ],
+      "mark_px": 0.0038,
+      "oi_usd_m": 14.92,
+      "source": "WHALE_CONSENSUS",
+      "risk_params": {
+        "entry_zone": [
+          0.0038,
+          0.0038
+        ],
+        "stop": 0.004,
+        "target1": 0.0035,
+        "target2": 0.0033,
+        "stop_pct": 4.5,
+        "target1_pct": 8.1,
+        "target2_pct": 13.5,
+        "risk_reward": 3.0
+      }
+    },
+    {
+      "coin": "XMR",
+      "direction": "LONG",
+      "score": 50,
+      "conviction": "HIGH",
+      "reasons": [
+        "3 top whales aligned LONG",
+        "extreme fear \u2014 contrarian long"
+      ],
+      "signals": [
+        "WHALE_CONSENSUS"
+      ],
+      "funding_apr": 0,
+      "whale_agreement": "3/3 (100%)",
+      "whale_avg_entry": 354.995,
+      "whale_names": [
+        "BobbyBigSize",
+        "x.com/SilkBtc",
+        "NAKED SHORTS ONLY"
+      ],
+      "mark_px": 354.995,
+      "oi_usd_m": 0,
+      "source": "WHALE_CONSENSUS",
+      "risk_params": {
+        "entry_zone": [
+          349.6701,
+          358.545
+        ],
+        "stop": 328.3704,
+        "target1": 402.9193,
+        "target2": 434.8689,
+        "stop_pct": 7.5,
+        "target1_pct": 13.5,
+        "target2_pct": 22.5,
+        "risk_reward": 3.0
+      }
+    }
+  ],
+  "summary": {
+    "market_regime": "MILD_DOWNTREND",
+    "macro_bias": "NEUTRAL",
+    "fear_greed": 16,
+    "fear_greed_cls": "Extreme Fear",
+    "btc_price": 49791,
+    "btc_dominance": 55.44,
+    "alt_season": false,
+    "top_strategies": [
+      "BIGTIME LONG (HIGH)",
+      "DYM LONG (HIGH)",
+      "INIT LONG (HIGH)",
+      "kPEPE SHORT (HIGH)",
+      "XMR LONG (HIGH)"
+    ],
+    "high_conviction_count": 12,
+    "total_markets_scanned": 235,
+    "traders_analysed": 20
+  }
+}
