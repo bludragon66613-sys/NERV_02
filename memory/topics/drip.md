@@ -707,3 +707,4 @@
 2026-12-30 · HFFTCRWQVLNMNELP · cosmetic_brightening_depigmentation · rank 84 · drp-478003-02
 2026-12-31 · WPEVW · cosmetic_antimicrobial_skin · rank 82 · drp-388960-03
 2026-12-31 · YNDT · cosmetic_antimicrobial_skin · rank 83 · drp-033199-03
+2026-12-31 · DETITLKDCM · cosmetic_antimicrobial_skin · rank 84 · drp-795289-00
