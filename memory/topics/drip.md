@@ -708,3 +708,4 @@
 2026-12-31 · WPEVW · cosmetic_antimicrobial_skin · rank 82 · drp-388960-03
 2026-12-31 · YNDT · cosmetic_antimicrobial_skin · rank 83 · drp-033199-03
 2026-12-31 · DETITLKDCM · cosmetic_antimicrobial_skin · rank 84 · drp-795289-00
+2027-01-01 · RCW · cosmetic_antiaging_neuromodulator · rank 79 · drp-792769-04
