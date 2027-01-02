@@ -711,3 +711,4 @@
 2027-01-01 · RCW · cosmetic_antiaging_neuromodulator · rank 79 · drp-792769-04
 2027-01-01 · MKLCCPIIACGGQSERPGQ · cosmetic_antiaging_neuromodulator · rank 87 · drp-075320-01
 2027-01-02 · KILPAWTNARTRYSFDVKEN · cosmetic_antiwrinkle_lifting · rank 79 · drp-262296-02
+2027-01-02 · HWNTRPS · cosmetic_antiwrinkle_lifting · rank 82 · drp-758341-00
